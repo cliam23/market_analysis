@@ -1,5 +1,5 @@
 {
-  "_snapshotTs": 1796795976081,
+  "_snapshotTs": 1796896323812,
   "_snapshotData": {
     "success": true,
     "strategy": "full_composite",
@@ -35,8 +35,8 @@
     "rlOverrideStats": {
       "totalRebalancesWithRl": 11,
       "divergedExposure": 9,
-      "divergedPositionCount": 4,
-      "divergedSizing": 7,
+      "divergedPositionCount": 5,
+      "divergedSizing": 8,
       "divergedAny": 11,
       "sampleDivergences": [
         {
@@ -119,7 +119,7 @@
           },
           "rl": {
             "exposure": 0.5,
-            "positionCount": 10,
+            "positionCount": 13,
             "sizing": "score"
           }
         }
@@ -208,25 +208,11 @@
         "positionCount": 15,
         "sizingMethod": "equal",
         "rebalanceWait": "standard",
-        "reward": -0.1901179577793122
+        "reward": -0.2916749046591014
       },
       {
         "date": "2025-06-16",
-        "stateIdx": 389,
-        "actionIdx": 5,
-        "explored": false,
-        "fallback": false,
-        "epsilon": 0,
-        "trainForcedRandom": false,
-        "exposure": 0.5,
-        "positionCount": 10,
-        "sizingMethod": "score",
-        "rebalanceWait": "standard",
-        "reward": -1.060860763649465
-      },
-      {
-        "date": "2025-09-15",
-        "stateIdx": 849,
+        "stateIdx": 453,
         "actionIdx": 11,
         "explored": false,
         "fallback": false,
@@ -236,35 +222,49 @@
         "positionCount": 15,
         "sizingMethod": "score",
         "rebalanceWait": "standard",
-        "reward": -1.6922703792732487
+        "reward": -0.7262610374760448
       },
       {
-        "date": "2025-12-15",
-        "stateIdx": 133,
-        "actionIdx": 35,
+        "date": "2025-09-15",
+        "stateIdx": 913,
+        "actionIdx": 24,
         "explored": false,
         "fallback": false,
         "epsilon": 0,
         "trainForcedRandom": false,
         "exposure": 0.8,
+        "positionCount": 7,
+        "sizingMethod": "equal",
+        "rebalanceWait": "standard",
+        "reward": -0.47398617212058936
+      },
+      {
+        "date": "2025-12-15",
+        "stateIdx": 69,
+        "actionIdx": 47,
+        "explored": false,
+        "fallback": false,
+        "epsilon": 0,
+        "trainForcedRandom": false,
+        "exposure": 0.85,
         "positionCount": 15,
         "sizingMethod": "score",
         "rebalanceWait": "standard",
-        "reward": -0.16041275717581344
+        "reward": -0.8320760606498281
       },
       {
         "date": "2026-03-16",
-        "stateIdx": 1380,
-        "actionIdx": 1,
+        "stateIdx": 1444,
+        "actionIdx": 5,
         "explored": false,
         "fallback": false,
         "epsilon": 0,
         "trainForcedRandom": false,
         "exposure": 0.5,
-        "positionCount": 7,
-        "sizingMethod": "invVol",
+        "positionCount": 10,
+        "sizingMethod": "score",
         "rebalanceWait": "standard",
-        "reward": 0.3352771424080781
+        "reward": 0.8292500156993745
       },
       {
         "date": "2026-06-15",
@@ -278,21 +278,21 @@
         "positionCount": 7,
         "sizingMethod": "score",
         "rebalanceWait": "standard",
-        "reward": -1.9986571902609183
+        "reward": -1.9047099799041396
       },
       {
         "date": "2026-09-15",
-        "stateIdx": 849,
-        "actionIdx": 11,
+        "stateIdx": 913,
+        "actionIdx": 24,
         "explored": false,
         "fallback": false,
         "epsilon": 0,
         "trainForcedRandom": false,
-        "exposure": 0.5,
-        "positionCount": 15,
-        "sizingMethod": "score",
+        "exposure": 0.8,
+        "positionCount": 7,
+        "sizingMethod": "equal",
         "rebalanceWait": "standard",
-        "reward": -0.8821858975211344
+        "reward": -0.19533588124370405
       }
     ],
     "activeWeights": {
@@ -324,14 +324,14 @@
         {
           "name": "fundamental",
           "label": "Quality",
-          "ic": -0.022,
+          "ic": -0.0214,
           "icConfidence": {
-            "lower": -0.1977,
-            "upper": 0.1538,
+            "lower": -0.1972,
+            "upper": 0.1544,
             "significant": false
           },
           "spread": -0.59,
-          "contribution": 101.06,
+          "contribution": 159.16,
           "originalWeight": 0.11764705882352942,
           "suggestedWeight": 0.118,
           "color": "#22c55e"
@@ -339,13 +339,13 @@
         {
           "name": "dcf",
           "label": "DCF",
-          "ic": -0.0047,
+          "ic": -0.0023,
           "icConfidence": {
-            "lower": -0.2004,
-            "upper": 0.191,
+            "lower": -0.1977,
+            "upper": 0.1931,
             "significant": false
           },
-          "spread": -2.76,
+          "spread": -2.91,
           "contribution": 0,
           "originalWeight": 0,
           "suggestedWeight": 0,
@@ -369,14 +369,14 @@
         {
           "name": "momentum",
           "label": "Momentum",
-          "ic": -0.0412,
+          "ic": -0.041,
           "icConfidence": {
-            "lower": -0.1322,
-            "upper": 0.0497,
+            "lower": -0.1311,
+            "upper": 0.0491,
             "significant": false
           },
           "spread": -2.02,
-          "contribution": 667.85,
+          "contribution": 1118.64,
           "originalWeight": 0.35294117647058826,
           "suggestedWeight": 0.353,
           "color": "#06b6d4"
@@ -384,14 +384,14 @@
         {
           "name": "value",
           "label": "Value",
-          "ic": -0.0449,
+          "ic": -0.0447,
           "icConfidence": {
-            "lower": -0.1507,
+            "lower": -0.1501,
             "upper": 0.0608,
             "significant": false
           },
           "spread": -1.23,
-          "contribution": 452.92,
+          "contribution": 816.37,
           "originalWeight": 0.35294117647058826,
           "suggestedWeight": 0.353,
           "color": "#8b5cf6"
@@ -399,20 +399,20 @@
         {
           "name": "earningsMomentum",
           "label": "Earnings momentum",
-          "ic": 0.0128,
+          "ic": 0,
           "icConfidence": {
-            "lower": -0.0633,
-            "upper": 0.0888,
+            "lower": -0.0798,
+            "upper": 0.0798,
             "significant": false
           },
-          "spread": 0.91,
-          "contribution": 179.04,
+          "spread": 1.42,
+          "contribution": 298.13,
           "originalWeight": 0.17647058823529413,
           "suggestedWeight": 0.176,
           "color": "#ec4899"
         }
       ],
-      "totalContribution": 1400.86,
+      "totalContribution": 2392.3,
       "periodsAnalyzed": 10,
       "avgStocksPerPeriod": 42,
       "insight": "Valuation had the highest average IC (+0.054, spread +1.1%/period). Value averaged negative IC (-0.045) — adaptive weights should not increase that pillar when IC stays negative. Suggested blend vs effective ranking mix: Valuation 0% → 0%.",
@@ -448,7 +448,7 @@
           "normal": 1,
           "caution": 1
         },
-        "avgExposure": 0.63,
+        "avgExposure": 0.69,
         "exposureMap": {
           "strong_bull": 1,
           "normal": 0.95,
@@ -458,7 +458,7 @@
           "bear": 0.5
         }
       },
-      "totalStopsTriggered": 6,
+      "totalStopsTriggered": 9,
       "stopsDetail": [
         {
           "date": "2024-05-24",
@@ -491,6 +491,16 @@
           "congressSentiment": "neutral"
         },
         {
+          "date": "2025-03-06",
+          "ticker": "AVGO",
+          "return": "-28.0%",
+          "lossPct": -28,
+          "daysHeld": 80,
+          "regimeAtExit": "pullback",
+          "congressScore": 0,
+          "congressSentiment": "neutral"
+        },
+        {
           "date": "2025-03-11",
           "ticker": "MSFT",
           "return": "-15.2%",
@@ -511,11 +521,31 @@
           "congressSentiment": "neutral"
         },
         {
+          "date": "2025-12-15",
+          "ticker": "ORCL",
+          "return": "-28.0%",
+          "lossPct": -28,
+          "daysHeld": 182,
+          "regimeAtExit": "strong_bull",
+          "congressScore": 0,
+          "congressSentiment": "neutral"
+        },
+        {
           "date": "2026-02-04",
           "ticker": "QCOM",
           "return": "-16.9%",
           "lossPct": -16.94,
           "daysHeld": 51,
+          "regimeAtExit": "strong_bull",
+          "congressScore": 0,
+          "congressSentiment": "neutral"
+        },
+        {
+          "date": "2026-03-13",
+          "ticker": "BAC",
+          "return": "-15.6%",
+          "lossPct": -15.56,
+          "daysHeld": 88,
           "regimeAtExit": "strong_bull",
           "congressScore": 0,
           "congressSentiment": "neutral"
@@ -539,7 +569,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "TXN": {
+      "KO": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -572,30 +602,6 @@
         "politicians": []
       },
       "PM": {
-        "score": 0,
-        "sentiment": "neutral",
-        "hasSignal": false,
-        "netBuys": 0,
-        "netSells": 0,
-        "politicians": []
-      },
-      "V": {
-        "score": 0,
-        "sentiment": "neutral",
-        "hasSignal": false,
-        "netBuys": 0,
-        "netSells": 0,
-        "politicians": []
-      },
-      "KO": {
-        "score": 0,
-        "sentiment": "neutral",
-        "hasSignal": false,
-        "netBuys": 0,
-        "netSells": 0,
-        "politicians": []
-      },
-      "XOM": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -644,6 +650,14 @@
         "politicians": []
       },
       "BAC": {
+        "score": 0,
+        "sentiment": "neutral",
+        "hasSignal": false,
+        "netBuys": 0,
+        "netSells": 0,
+        "politicians": []
+      },
+      "TXN": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -723,7 +737,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "GOOGL": {
+      "AVGO": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -731,7 +745,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "MA": {
+      "GOOGL": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -771,7 +785,15 @@
         "netSells": 0,
         "politicians": []
       },
-      "AVGO": {
+      "XOM": {
+        "score": 0,
+        "sentiment": "neutral",
+        "hasSignal": false,
+        "netBuys": 0,
+        "netSells": 0,
+        "politicians": []
+      },
+      "ABT": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -803,7 +825,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "UPS": {
+      "HON": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -811,7 +833,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "UNH": {
+      "UPS": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -828,46 +850,46 @@
     "regimeSplit": {
       "strong_bull": {
         "daysInRegime": 204,
-        "return": 22.84,
-        "alpha": -8.88,
-        "sharpe": -1.48,
-        "maxDD": -2.58,
+        "return": 21.34,
+        "alpha": -10.38,
+        "sharpe": -1.57,
+        "maxDD": -4.65,
         "benchmarkReturn": 31.72,
         "numPeriods": 40
       },
       "normal": {
         "daysInRegime": 62,
-        "return": 8.53,
-        "alpha": -18.19,
-        "sharpe": -6.76,
-        "maxDD": -1.58,
+        "return": 9.55,
+        "alpha": -17.17,
+        "sharpe": -6.36,
+        "maxDD": -2.56,
         "benchmarkReturn": 26.72,
         "numPeriods": 11
       },
       "pullback": {
         "daysInRegime": 274,
-        "return": -6.32,
-        "alpha": -7.92,
-        "sharpe": -1.05,
-        "maxDD": -10.27,
+        "return": -2.98,
+        "alpha": -4.58,
+        "sharpe": -0.56,
+        "maxDD": -8.8,
         "benchmarkReturn": 1.6,
         "numPeriods": 54
       },
       "caution": {
         "daysInRegime": 59,
-        "return": -6.02,
-        "alpha": 0.14,
+        "return": -5.85,
+        "alpha": 0.31,
         "sharpe": null,
-        "maxDD": -7.69,
+        "maxDD": -7.73,
         "benchmarkReturn": -6.16,
         "numPeriods": 13
       },
       "bear": {
         "daysInRegime": 27,
-        "return": -8.12,
-        "alpha": 5.22,
+        "return": -7.85,
+        "alpha": 5.48,
         "sharpe": null,
-        "maxDD": -8.26,
+        "maxDD": -8.19,
         "benchmarkReturn": -13.34,
         "numPeriods": 6
       }
@@ -875,9 +897,9 @@
     "regimeDiversification": {
       "positiveAlphaRegimes": 2,
       "totalRegimesObserved": 5,
-      "worstRegimeAlpha": -18.19,
-      "bestRegimeAlpha": 5.22,
-      "alphaRange": 23.41,
+      "worstRegimeAlpha": -17.17,
+      "bestRegimeAlpha": 5.48,
+      "alphaRange": 22.65,
       "robustnessScore": 0.4
     },
     "inflationSource": "constant_fallback",
@@ -886,30 +908,30 @@
     "inflationDetail": "Set FRED_API_KEY for official U.S. CPI (free key: fred.stlouisfed.org/docs/api/api_key.html). Using ~3%/yr compound fallback.",
     "inflationBaselineAnnualPct": 3,
     "performance": {
-      "totalReturn": "7.85",
-      "annualizedReturn": "3.07",
+      "totalReturn": "11.89",
+      "annualizedReturn": "4.59",
       "benchmarkReturn": "37.92",
       "benchmarkAnnualized": "13.70",
-      "alpha": "-10.63",
-      "sharpe": "-0.13",
+      "alpha": "-9.11",
+      "sharpe": "0.03",
       "benchmarkSharpe": "0.70",
-      "maxDrawdown": "-13.74",
+      "maxDrawdown": "-13.96",
       "benchmarkMaxDD": "-16.51",
-      "annualizedVol": "9.61",
+      "annualizedVol": "10.39",
       "benchmarkVol": "13.50",
-      "winRate": "33.3",
-      "avgWin": "18.4",
-      "avgLoss": "-9.9",
-      "hitRate": "25.8",
-      "totalTrades": 107,
-      "totalStops": 6,
+      "winRate": "32.7",
+      "avgWin": "21.1",
+      "avgLoss": "-11.1",
+      "hitRate": "32.3",
+      "totalTrades": 110,
+      "totalStops": 9,
       "period": "2024-03-15 to 2026-09-15",
       "years": "2.5",
       "aggressiveMetrics": null,
-      "nameSwapsTotal": 42,
-      "nameSwapsPerRebalance": 3.8182,
-      "monthlyTurnover": 1.3977,
-      "avgHoldingPeriodDays": 178,
+      "nameSwapsTotal": 40,
+      "nameSwapsPerRebalance": 3.6364,
+      "monthlyTurnover": 1.3311,
+      "avgHoldingPeriodDays": 180.5,
       "oneMonthSellCount": 0,
       "oneMonthSellAvgReturnPct": 0,
       "rebuyWithin60d": 0,
@@ -2070,2617 +2092,2617 @@
       },
       {
         "date": "2024-12-17",
-        "portfolio": 11026.788997650146,
+        "portfolio": 11016.318981170654,
         "benchmark": 11685.383734251931,
         "cashInflationAdjusted": 10226.700901396549
       },
       {
         "date": "2024-12-18",
-        "portfolio": 10788.409149169922,
+        "portfolio": 10772.379119873047,
         "benchmark": 11350.90052160061,
         "cashInflationAdjusted": 10227.528557143622
       },
       {
         "date": "2024-12-19",
-        "portfolio": 10815.70902633667,
+        "portfolio": 10791.059001922607,
         "benchmark": 11305.375009529838,
         "cashInflationAdjusted": 10228.356279873591
       },
       {
         "date": "2024-12-20",
-        "portfolio": 10841.239028930664,
+        "portfolio": 10814.308990478516,
         "benchmark": 11395.865445062751,
         "cashInflationAdjusted": 10229.184069591878
       },
       {
         "date": "2024-12-23",
-        "portfolio": 10819.558990478516,
+        "portfolio": 10803.258972167969,
         "benchmark": 11470.305926252826,
         "cashInflationAdjusted": 10231.667840730852
       },
       {
         "date": "2024-12-24",
-        "portfolio": 10931.089153289795,
+        "portfolio": 10915.369121551514,
         "benchmark": 11611.416819892023,
         "cashInflationAdjusted": 10232.495898456622
       },
       {
         "date": "2024-12-26",
-        "portfolio": 10928.32899093628,
+        "portfolio": 10917.848964691162,
         "benchmark": 11601.559593427464,
         "cashInflationAdjusted": 10234.152214959868
       },
       {
         "date": "2024-12-27",
-        "portfolio": 10845.27910232544,
+        "portfolio": 10835.139087677002,
         "benchmark": 11486.501849265065,
         "cashInflationAdjusted": 10234.980473748194
       },
       {
         "date": "2024-12-30",
-        "portfolio": 10757.729015350342,
+        "portfolio": 10748.069026947021,
         "benchmark": 11347.237496875287,
         "cashInflationAdjusted": 10237.465652325069
       },
       {
         "date": "2024-12-31",
-        "portfolio": 10730.949039459229,
+        "portfolio": 10716.529026031494,
         "benchmark": 11312.540315678181,
         "cashInflationAdjusted": 10238.294179272745
       },
       {
         "date": "2025-01-02",
-        "portfolio": 10726.8490524292,
+        "portfolio": 10716.73902130127,
         "benchmark": 11273.843135974796,
         "cashInflationAdjusted": 10239.951434333729
       },
       {
         "date": "2025-01-03",
-        "portfolio": 10787.39905166626,
+        "portfolio": 10778.899066925049,
         "benchmark": 11391.470172266825,
         "cashInflationAdjusted": 10240.780162457891
       },
       {
         "date": "2025-01-06",
-        "portfolio": 10853.989082336426,
+        "portfolio": 10858.779090881348,
         "benchmark": 11408.459718135386,
         "cashInflationAdjusted": 10243.266749270197
       },
       {
         "date": "2025-01-07",
-        "portfolio": 10798.339096069336,
+        "portfolio": 10795.889099121094,
         "benchmark": 11338.83572494628,
         "cashInflationAdjusted": 10244.095745705667
       },
       {
         "date": "2025-01-08",
-        "portfolio": 10821.589042663574,
+        "portfolio": 10814.8090133667,
         "benchmark": 11354.023264265175,
         "cashInflationAdjusted": 10244.924809232532
       },
       {
         "date": "2025-01-10",
-        "portfolio": 10725.199081420898,
+        "portfolio": 10725.149063110352,
         "benchmark": 11193.693055179965,
         "cashInflationAdjusted": 10246.58313758218
       },
       {
         "date": "2025-01-13",
-        "portfolio": 10672.319034576416,
+        "portfolio": 10673.009021759033,
         "benchmark": 11240.75406127884,
         "cashInflationAdjusted": 10249.071133427897
       },
       {
         "date": "2025-01-14",
-        "portfolio": 10676.54899597168,
+        "portfolio": 10672.539001464844,
         "benchmark": 11239.158718036633,
         "cashInflationAdjusted": 10249.900599617193
       },
       {
         "date": "2025-01-15",
-        "portfolio": 10833.068901062012,
+        "portfolio": 10819.028923034668,
         "benchmark": 11412.770294324762,
         "cashInflationAdjusted": 10250.730132935905
       },
       {
         "date": "2025-01-16",
-        "portfolio": 10798.879028320312,
+        "portfolio": 10785.459014892578,
         "benchmark": 11385.7013379704,
         "cashInflationAdjusted": 10251.559733389468
       },
       {
         "date": "2025-01-17",
-        "portfolio": 10853.19905090332,
+        "portfolio": 10846.249038696289,
         "benchmark": 11486.423861944013,
         "cashInflationAdjusted": 10252.389400983311
       },
       {
         "date": "2025-01-21",
-        "portfolio": 10963.509090423584,
+        "portfolio": 10956.069087982178,
         "benchmark": 11608.53871537866,
         "cashInflationAdjusted": 10255.708742870187
       },
       {
         "date": "2025-01-22",
-        "portfolio": 11032.3890914917,
+        "portfolio": 11026.429100036621,
         "benchmark": 11645.720768415442,
         "cashInflationAdjusted": 10256.538746246957
       },
       {
         "date": "2025-01-23",
-        "portfolio": 11101.418899536133,
+        "portfolio": 11087.788925170898,
         "benchmark": 11741.485534986878,
         "cashInflationAdjusted": 10257.368816796616
       },
       {
         "date": "2025-01-24",
-        "portfolio": 11110.529109954834,
+        "portfolio": 11102.049114227295,
         "benchmark": 11726.090156623599,
         "cashInflationAdjusted": 10258.198954524602
       },
       {
         "date": "2025-01-27",
-        "portfolio": 11073.709064483643,
+        "portfolio": 11008.509052276611,
         "benchmark": 11682.003873519476,
         "cashInflationAdjusted": 10260.689770832898
       },
       {
         "date": "2025-01-28",
-        "portfolio": 11152.278995513916,
+        "portfolio": 11092.589008331299,
         "benchmark": 11698.021100670983,
         "cashInflationAdjusted": 10261.520177328566
       },
       {
         "date": "2025-01-29",
-        "portfolio": 11128.83903503418,
+        "portfolio": 11066.69905090332,
         "benchmark": 11642.150125764547,
         "cashInflationAdjusted": 10262.350651029752
       },
       {
         "date": "2025-01-30",
-        "portfolio": 11317.269027709961,
+        "portfolio": 11247.229019165039,
         "benchmark": 11761.838519101324,
         "cashInflationAdjusted": 10263.18119194189
       },
       {
         "date": "2025-01-31",
-        "portfolio": 11282.019008636475,
+        "portfolio": 11228.169017791748,
         "benchmark": 11745.59646001976,
         "cashInflationAdjusted": 10264.011800070424
       },
       {
         "date": "2025-02-03",
-        "portfolio": 11292.739097595215,
+        "portfolio": 11226.829078674316,
         "benchmark": 11708.164239748274,
         "cashInflationAdjusted": 10266.50402780879
       },
       {
         "date": "2025-02-04",
-        "portfolio": 11359.248893737793,
+        "portfolio": 11302.878898620605,
         "benchmark": 11780.577967023999,
         "cashInflationAdjusted": 10267.334904857305
       },
       {
         "date": "2025-02-05",
-        "portfolio": 11376.148986816406,
+        "portfolio": 11322.169006347656,
         "benchmark": 11816.24781015865,
         "cashInflationAdjusted": 10268.165849149416
       },
       {
         "date": "2025-02-06",
-        "portfolio": 11383.219081878662,
+        "portfolio": 11327.729106903076,
         "benchmark": 11809.925304860692,
         "cashInflationAdjusted": 10268.99686069057
       },
       {
         "date": "2025-02-07",
-        "portfolio": 11286.04906463623,
+        "portfolio": 11228.479057312012,
         "benchmark": 11689.535559933702,
         "cashInflationAdjusted": 10269.827939486202
       },
       {
         "date": "2025-02-10",
-        "portfolio": 11319.578918457031,
+        "portfolio": 11269.438919067383,
         "benchmark": 11780.761629199462,
         "cashInflationAdjusted": 10272.321579454434
       },
       {
         "date": "2025-02-11",
-        "portfolio": 11325.089012145996,
+        "portfolio": 11275.738990783691,
         "benchmark": 11778.810270505644,
         "cashInflationAdjusted": 10273.152927322431
       },
       {
         "date": "2025-02-12",
-        "portfolio": 11287.528968811035,
+        "portfolio": 11239.588996887207,
         "benchmark": 11748.317779953544,
         "cashInflationAdjusted": 10273.984342472131
       },
       {
         "date": "2025-02-13",
-        "portfolio": 11356.929107666016,
+        "portfolio": 11306.729110717773,
         "benchmark": 11857.573846012101,
         "cashInflationAdjusted": 10274.815824908981
       },
       {
         "date": "2025-02-14",
-        "portfolio": 11364.26895904541,
+        "portfolio": 11312.858940124512,
         "benchmark": 11826.181848898594,
         "cashInflationAdjusted": 10275.64737463842
       },
       {
         "date": "2025-02-18",
-        "portfolio": 11343.469009399414,
+        "portfolio": 11283.699020385742,
         "benchmark": 11825.242537502629,
         "cashInflationAdjusted": 10278.974246591033
       },
       {
         "date": "2025-02-19",
-        "portfolio": 11342.389011383057,
+        "portfolio": 11282.92900466919,
         "benchmark": 11883.572142956553,
         "cashInflationAdjusted": 10279.806132865137
       },
       {
         "date": "2025-02-20",
-        "portfolio": 11172.299053192139,
+        "portfolio": 11116.069026947021,
         "benchmark": 11837.613149037428,
         "cashInflationAdjusted": 10280.638086464516
       },
       {
         "date": "2025-02-21",
-        "portfolio": 11001.579029083252,
+        "portfolio": 10943.03902053833,
         "benchmark": 11686.71830049181,
         "cashInflationAdjusted": 10281.470107394616
       },
       {
         "date": "2025-02-24",
-        "portfolio": 10959.639015197754,
+        "portfolio": 10888.879005432129,
         "benchmark": 11645.150942753995,
         "cashInflationAdjusted": 10283.966574223765
       },
       {
         "date": "2025-02-25",
-        "portfolio": 10987.158992767334,
+        "portfolio": 10905.978954315186,
         "benchmark": 11624.944938340943,
         "cashInflationAdjusted": 10284.798864531258
       },
       {
         "date": "2025-02-26",
-        "portfolio": 10969.348964691162,
+        "portfolio": 10901.328945159912,
         "benchmark": 11598.272514519573,
         "cashInflationAdjusted": 10285.631222196727
       },
       {
         "date": "2025-02-27",
-        "portfolio": 10876.11894607544,
+        "portfolio": 10789.408939361572,
         "benchmark": 11459.342832918095,
         "cashInflationAdjusted": 10286.46364722562
       },
       {
         "date": "2025-02-28",
-        "portfolio": 11020.098991394043,
+        "portfolio": 10923.528984069824,
         "benchmark": 11626.175711673188,
         "cashInflationAdjusted": 10287.296139623395
       },
       {
         "date": "2025-03-03",
-        "portfolio": 10892.118991851807,
+        "portfolio": 10784.879001617432,
         "benchmark": 11509.638307517547,
         "cashInflationAdjusted": 10289.794021084499
       },
       {
         "date": "2025-03-04",
-        "portfolio": 10714.358993530273,
+        "portfolio": 10627.078979492188,
         "benchmark": 11371.29289733355,
         "cashInflationAdjusted": 10290.626783012309
       },
       {
         "date": "2025-03-05",
-        "portfolio": 10797.789070129395,
+        "portfolio": 10711.379081726074,
         "benchmark": 11482.325353189268,
         "cashInflationAdjusted": 10291.45961233626
       },
       {
         "date": "2025-03-06",
-        "portfolio": 10627.059043884277,
+        "portfolio": 10537.549034118652,
         "benchmark": 11314.218653222637,
         "cashInflationAdjusted": 10292.292509061808
       },
       {
         "date": "2025-03-07",
-        "portfolio": 10634.879127502441,
+        "portfolio": 10548.419105529785,
         "benchmark": 11377.635013494108,
         "cashInflationAdjusted": 10293.125473194408
       },
       {
         "date": "2025-03-10",
-        "portfolio": 10376.638931274414,
+        "portfolio": 10299.82893371582,
         "benchmark": 11123.528023093972,
         "cashInflationAdjusted": 10295.62477008908
       },
       {
         "date": "2025-03-11",
-        "portfolio": 10284.969024658203,
+        "portfolio": 10219.479034423828,
         "benchmark": 11013.538431519293,
         "cashInflationAdjusted": 10296.458003904447
       },
       {
         "date": "2025-03-12",
-        "portfolio": 10305.249019622803,
+        "portfolio": 10240.919002532959,
         "benchmark": 11031.737484309395,
         "cashInflationAdjusted": 10297.291305154147
       },
       {
         "date": "2025-03-13",
-        "portfolio": 10167.149002075195,
+        "portfolio": 10107.628982543945,
         "benchmark": 10878.368199019054,
         "cashInflationAdjusted": 10298.124673843638
       },
       {
         "date": "2025-03-14",
-        "portfolio": 10294.189010620117,
+        "portfolio": 10226.858993530273,
         "benchmark": 11053.822129618688,
         "cashInflationAdjusted": 10298.95810997838
       },
       {
         "date": "2025-03-17",
-        "portfolio": 10373.2389793396,
+        "portfolio": 10301.558986663818,
         "benchmark": 11141.402132157238,
         "cashInflationAdjusted": 10301.458823108676
       },
       {
         "date": "2025-03-18",
-        "portfolio": 10360.888927459717,
+        "portfolio": 10289.208934783936,
         "benchmark": 11027.187638517453,
         "cashInflationAdjusted": 10302.292529079
       },
       {
         "date": "2025-03-19",
-        "portfolio": 10404.388957977295,
+        "portfolio": 10332.708965301514,
         "benchmark": 11133.304174837105,
         "cashInflationAdjusted": 10303.126302521869
       },
       {
         "date": "2025-03-20",
-        "portfolio": 10371.278972625732,
+        "portfolio": 10299.598979949951,
         "benchmark": 11100.425548557645,
         "cashInflationAdjusted": 10303.96014344274
       },
       {
         "date": "2025-03-21",
-        "portfolio": 10347.838848114014,
+        "portfolio": 10276.158855438232,
         "benchmark": 11107.73342046335,
         "cashInflationAdjusted": 10304.794051847082
       },
       {
         "date": "2025-03-24",
-        "portfolio": 10380.398937225342,
+        "portfolio": 10308.71894454956,
         "benchmark": 11281.42971983928,
         "cashInflationAdjusted": 10307.296182015521
       },
       {
         "date": "2025-03-25",
-        "portfolio": 10358.008907318115,
+        "portfolio": 10286.328914642334,
         "benchmark": 11272.695941670827,
         "cashInflationAdjusted": 10308.130360408348
       },
       {
         "date": "2025-03-26",
-        "portfolio": 10372.438930511475,
+        "portfolio": 10300.758937835693,
         "benchmark": 11194.110365009265,
         "cashInflationAdjusted": 10308.964606311953
       },
       {
         "date": "2025-03-27",
-        "portfolio": 10351.1589012146,
+        "portfolio": 10279.478908538818,
         "benchmark": 11173.681686416749,
         "cashInflationAdjusted": 10309.7989197318
       },
       {
         "date": "2025-03-28",
-        "portfolio": 10329.118923187256,
+        "portfolio": 10257.438930511475,
         "benchmark": 10981.513638534172,
         "cashInflationAdjusted": 10310.633300673355
       },
       {
         "date": "2025-03-31",
-        "portfolio": 10389.958934783936,
+        "portfolio": 10318.278942108154,
         "benchmark": 11069.560602798903,
         "cashInflationAdjusted": 10313.136848682905
       },
       {
         "date": "2025-04-01",
-        "portfolio": 10384.308940887451,
+        "portfolio": 10312.62894821167,
         "benchmark": 11068.294549703627,
         "cashInflationAdjusted": 10313.971499765938
       },
       {
         "date": "2025-04-02",
-        "portfolio": 10375.858882904053,
+        "portfolio": 10304.178890228271,
         "benchmark": 11125.72122625525,
         "cashInflationAdjusted": 10314.806218398
       },
       {
         "date": "2025-04-03",
-        "portfolio": 10236.358898162842,
+        "portfolio": 10164.67890548706,
         "benchmark": 10745.005614584512,
         "cashInflationAdjusted": 10315.641004584566
       },
       {
         "date": "2025-04-04",
-        "portfolio": 9928.248958587646,
+        "portfolio": 9856.568965911865,
         "benchmark": 10106.705593687375,
         "cashInflationAdjusted": 10316.4758583311
       },
       {
         "date": "2025-04-07",
-        "portfolio": 9894.628910064697,
+        "portfolio": 9822.948917388916,
         "benchmark": 10072.241057742425,
         "cashInflationAdjusted": 10318.980824985187
       },
       {
         "date": "2025-04-08",
-        "portfolio": 9819.318897247314,
+        "portfolio": 9747.638904571533,
         "benchmark": 9921.29620676287,
         "cashInflationAdjusted": 10319.815949026271
       },
       {
         "date": "2025-04-09",
-        "portfolio": 10060.628841400146,
+        "portfolio": 9988.948848724365,
         "benchmark": 10722.082266713307,
         "cashInflationAdjusted": 10320.651140654669
       },
       {
         "date": "2025-04-10",
-        "portfolio": 9931.988910675049,
+        "portfolio": 9860.308917999268,
         "benchmark": 10393.924462152028,
         "cashInflationAdjusted": 10321.486399875845
       },
       {
         "date": "2025-04-11",
-        "portfolio": 9987.1989402771,
+        "portfolio": 9915.518947601318,
         "benchmark": 10545.54550208323,
         "cashInflationAdjusted": 10322.321726695276
       },
       {
         "date": "2025-04-14",
-        "portfolio": 10023.34899520874,
+        "portfolio": 9951.669002532959,
         "benchmark": 10648.075467254903,
         "cashInflationAdjusted": 10324.828112797777
       },
       {
         "date": "2025-04-15",
-        "portfolio": 10021.538860321045,
+        "portfolio": 9949.858867645264,
         "benchmark": 10634.263658368172,
         "cashInflationAdjusted": 10325.663710064922
       },
       {
         "date": "2025-04-16",
-        "portfolio": 9967.158977508545,
+        "portfolio": 9895.478984832764,
         "benchmark": 10429.835204888766,
         "cashInflationAdjusted": 10326.499374957679
       },
       {
         "date": "2025-04-17",
-        "portfolio": 9967.17892074585,
+        "portfolio": 9895.498928070068,
         "benchmark": 10454.806250766016,
         "cashInflationAdjusted": 10327.335107481515
       },
       {
         "date": "2025-04-21",
-        "portfolio": 9893.808917999268,
+        "portfolio": 9822.128925323486,
         "benchmark": 10242.423481198783,
         "cashInflationAdjusted": 10330.678713997162
       },
       {
         "date": "2025-04-22",
-        "portfolio": 9891.628902435303,
+        "portfolio": 9819.948909759521,
         "benchmark": 10459.931574083623,
         "cashInflationAdjusted": 10331.51478475852
       },
       {
         "date": "2025-04-23",
-        "portfolio": 9947.63888168335,
+        "portfolio": 9875.958889007568,
         "benchmark": 10596.848799548063,
         "cashInflationAdjusted": 10332.350923183809
       },
       {
         "date": "2025-04-24",
-        "portfolio": 9933.82899093628,
+        "portfolio": 9862.148998260498,
         "benchmark": 10740.995448881626,
         "cashInflationAdjusted": 10333.187129278504
       },
       {
         "date": "2025-04-25",
-        "portfolio": 9964.318935394287,
+        "portfolio": 9892.638942718506,
         "benchmark": 10838.884908781356,
         "cashInflationAdjusted": 10334.02340304808
       },
       {
         "date": "2025-04-28",
-        "portfolio": 9984.9889793396,
+        "portfolio": 9913.308986663818,
         "benchmark": 10848.320224616247,
         "cashInflationAdjusted": 10336.532630460877
       },
       {
         "date": "2025-04-29",
-        "portfolio": 10016.698963165283,
+        "portfolio": 9945.018970489502,
         "benchmark": 10924.211051608347,
         "cashInflationAdjusted": 10337.369174984759
       },
       {
         "date": "2025-04-30",
-        "portfolio": 10021.108951568604,
+        "portfolio": 9949.428958892822,
         "benchmark": 10941.746826986067,
         "cashInflationAdjusted": 10338.20578721091
       },
       {
         "date": "2025-05-01",
-        "portfolio": 10009.208904266357,
+        "portfolio": 9937.528911590576,
         "benchmark": 10904.61869040237,
         "cashInflationAdjusted": 10339.042467144815
       },
       {
         "date": "2025-05-02",
-        "portfolio": 10068.808986663818,
+        "portfolio": 9997.128993988037,
         "benchmark": 11077.491478101647,
         "cashInflationAdjusted": 10339.879214791947
       },
       {
         "date": "2025-05-05",
-        "portfolio": 10029.508907318115,
+        "portfolio": 9957.828914642334,
         "benchmark": 11016.08129658258,
         "cashInflationAdjusted": 10342.389864067534
       },
       {
         "date": "2025-05-06",
-        "portfolio": 10007.318996429443,
+        "portfolio": 9933.748989105225,
         "benchmark": 10901.954388038746,
         "cashInflationAdjusted": 10343.226882622395
       },
       {
         "date": "2025-05-07",
-        "portfolio": 10038.418849945068,
+        "portfolio": 9979.008846282959,
         "benchmark": 10953.078890361086,
         "cashInflationAdjusted": 10344.063968917892
       },
       {
         "date": "2025-05-08",
-        "portfolio": 10040.70885848999,
+        "portfolio": 9990.178874969482,
         "benchmark": 10977.773430693138,
         "cashInflationAdjusted": 10344.901122959507
       },
       {
         "date": "2025-05-09",
-        "portfolio": 10020.518901824951,
+        "portfolio": 9971.278896331787,
         "benchmark": 10957.135182399286,
         "cashInflationAdjusted": 10345.738344752723
       },
       {
         "date": "2025-05-12",
-        "portfolio": 10097.118892669678,
+        "portfolio": 10088.018901824951,
         "benchmark": 11253.269494215427,
         "cashInflationAdjusted": 10348.250416696803
       },
       {
         "date": "2025-05-13",
-        "portfolio": 10105.698970794678,
+        "portfolio": 10129.118968963623,
         "benchmark": 11276.048185516644,
         "cashInflationAdjusted": 10349.087909551256
       },
       {
         "date": "2025-05-14",
-        "portfolio": 10074.118907928467,
+        "portfolio": 10096.638896942139,
         "benchmark": 11264.307225551695,
         "cashInflationAdjusted": 10349.925470184731
       },
       {
         "date": "2025-05-15",
-        "portfolio": 10185.288921356201,
+        "portfolio": 10209.368923187256,
         "benchmark": 11375.730605888537,
         "cashInflationAdjusted": 10350.76309860271
       },
       {
         "date": "2025-05-16",
-        "portfolio": 10186.568935394287,
+        "portfolio": 10198.558940887451,
         "benchmark": 11459.293919706895,
         "cashInflationAdjusted": 10351.600794810682
       },
       {
         "date": "2025-05-19",
-        "portfolio": 10198.838939666748,
+        "portfolio": 10216.888957977295,
         "benchmark": 11477.070078271614,
         "cashInflationAdjusted": 10354.11429022942
       },
       {
         "date": "2025-05-20",
-        "portfolio": 10177.4489402771,
+        "portfolio": 10198.648921966553,
         "benchmark": 11455.611990644707,
         "cashInflationAdjusted": 10354.952257652229
       },
       {
         "date": "2025-05-21",
-        "portfolio": 10123.928890228271,
+        "portfolio": 10139.278881072998,
         "benchmark": 11296.707576680777,
         "cashInflationAdjusted": 10355.790292892463
       },
       {
         "date": "2025-05-22",
-        "portfolio": 10112.818904876709,
+        "portfolio": 10130.568904876709,
         "benchmark": 11268.612948677528,
         "cashInflationAdjusted": 10356.628395955619
       },
       {
         "date": "2025-05-23",
-        "portfolio": 10101.728939056396,
+        "portfolio": 10114.048946380615,
         "benchmark": 11221.601461462677,
         "cashInflationAdjusted": 10357.466566847177
       },
       {
         "date": "2025-05-27",
-        "portfolio": 10169.359004974365,
+        "portfolio": 10202.468990325928,
         "benchmark": 11448.876220602278,
         "cashInflationAdjusted": 10360.819928807263
       },
       {
         "date": "2025-05-28",
-        "portfolio": 10130.048900604248,
+        "portfolio": 10174.498882293701,
         "benchmark": 11396.744378990514,
         "cashInflationAdjusted": 10361.658438923201
       },
       {
         "date": "2025-05-29",
-        "portfolio": 10153.89895248413,
+        "portfolio": 10205.96895980835,
         "benchmark": 11432.645914309673,
         "cashInflationAdjusted": 10362.497016900486
       },
       {
         "date": "2025-05-30",
-        "portfolio": 10167.18885421753,
+        "portfolio": 10219.558879852295,
         "benchmark": 11459.757584943625,
         "cashInflationAdjusted": 10363.335662744616
       },
       {
         "date": "2025-06-02",
-        "portfolio": 10201.92890548706,
+        "portfolio": 10274.218929290771,
         "benchmark": 11500.281703795783,
         "cashInflationAdjusted": 10365.852007532967
       },
       {
         "date": "2025-06-03",
-        "portfolio": 10217.208980560303,
+        "portfolio": 10313.919002532959,
         "benchmark": 11558.83467875613,
         "cashInflationAdjusted": 10366.690924899387
       },
       {
         "date": "2025-06-04",
-        "portfolio": 10204.008892059326,
+        "portfolio": 10313.408855438232,
         "benchmark": 11563.905081440398,
         "cashInflationAdjusted": 10367.529910160114
       },
       {
         "date": "2025-06-05",
-        "portfolio": 10213.238918304443,
+        "portfolio": 10319.188899993896,
         "benchmark": 11479.297490589648,
         "cashInflationAdjusted": 10368.368963320645
       },
       {
         "date": "2025-06-06",
-        "portfolio": 10263.888912200928,
+        "portfolio": 10330.83889389038,
         "benchmark": 11574.829110035025,
         "cashInflationAdjusted": 10369.208084386471
       },
       {
         "date": "2025-06-09",
-        "portfolio": 10284.668865203857,
+        "portfolio": 10343.668865203857,
         "benchmark": 11607.291538309004,
         "cashInflationAdjusted": 10371.725855070701
       },
       {
         "date": "2025-06-10",
-        "portfolio": 10289.078960418701,
+        "portfolio": 10349.128978729248,
         "benchmark": 11691.585036510207,
         "cashInflationAdjusted": 10372.565247812681
       },
       {
         "date": "2025-06-11",
-        "portfolio": 10311.038906097412,
+        "portfolio": 10395.92892074585,
         "benchmark": 11686.061236564163,
         "cashInflationAdjusted": 10373.404708487444
       },
       {
         "date": "2025-06-12",
-        "portfolio": 10336.508892059326,
+        "portfolio": 10430.878917694092,
         "benchmark": 11749.37219371838,
         "cashInflationAdjusted": 10374.24423710048
       },
       {
         "date": "2025-06-13",
-        "portfolio": 10329.418910980225,
+        "portfolio": 10401.67890548706,
         "benchmark": 11650.827028146035,
         "cashInflationAdjusted": 10375.083833657298
       },
       {
         "date": "2025-06-16",
-        "portfolio": 10372.168956756592,
+        "portfolio": 10454.628978729248,
         "benchmark": 11718.887182146012,
         "cashInflationAdjusted": 10377.603031045393
       },
       {
         "date": "2025-06-17",
-        "portfolio": 10359.438915252686,
+        "portfolio": 10437.018901824951,
         "benchmark": 11606.455157746359,
         "cashInflationAdjusted": 10378.442899432308
       },
       {
         "date": "2025-06-18",
-        "portfolio": 10354.43883895874,
+        "portfolio": 10440.658824920654,
         "benchmark": 11575.17095895108,
         "cashInflationAdjusted": 10379.282835790495
       },
       {
         "date": "2025-06-20",
-        "portfolio": 10347.228870391846,
+        "portfolio": 10428.49891281128,
         "benchmark": 11535.331212991921,
         "cashInflationAdjusted": 10380.962912442701
       },
       {
         "date": "2025-06-23",
-        "portfolio": 10390.388790130615,
+        "portfolio": 10488.028820037842,
         "benchmark": 11650.06734047679,
         "cashInflationAdjusted": 10383.48353734311
       },
       {
         "date": "2025-06-24",
-        "portfolio": 10409.16897201538,
+        "portfolio": 10545.228954315186,
         "benchmark": 11768.947945995136,
         "cashInflationAdjusted": 10384.323881644485
       },
       {
         "date": "2025-06-25",
-        "portfolio": 10373.978954315186,
+        "portfolio": 10513.838939666748,
         "benchmark": 11730.575811482388,
         "cashInflationAdjusted": 10385.16429395565
       },
       {
         "date": "2025-06-26",
-        "portfolio": 10410.658863067627,
+        "portfolio": 10559.188915252686,
         "benchmark": 11804.361825426748,
         "cashInflationAdjusted": 10386.004774282108
       },
       {
         "date": "2025-06-27",
-        "portfolio": 10399.638996124268,
+        "portfolio": 10549.539028167725,
         "benchmark": 11846.089827998956,
         "cashInflationAdjusted": 10386.845322629368
       },
       {
         "date": "2025-06-30",
-        "portfolio": 10454.218921661377,
+        "portfolio": 10623.238903045654,
         "benchmark": 11908.813104386982,
         "cashInflationAdjusted": 10389.367375850992
       },
       {
         "date": "2025-07-01",
-        "portfolio": 10441.84892654419,
+        "portfolio": 10568.378902435303,
         "benchmark": 11921.602261833708,
         "cashInflationAdjusted": 10390.208196336505
       },
       {
         "date": "2025-07-02",
-        "portfolio": 10438.878925323486,
+        "portfolio": 10576.638896942139,
         "benchmark": 11971.005254665984,
         "cashInflationAdjusted": 10391.049084870345
       },
       {
         "date": "2025-07-03",
-        "portfolio": 10504.978954315186,
+        "portfolio": 10656.758953094482,
         "benchmark": 12056.514033426813,
         "cashInflationAdjusted": 10391.890041458022
       },
       {
         "date": "2025-07-07",
-        "portfolio": 10478.438930511475,
+        "portfolio": 10631.328899383545,
         "benchmark": 11950.59688368438,
         "cashInflationAdjusted": 10395.254548457251
       },
       {
         "date": "2025-07-08",
-        "portfolio": 10470.228939056396,
+        "portfolio": 10609.648906707764,
         "benchmark": 11933.753627354585,
         "cashInflationAdjusted": 10396.095845396734
       },
       {
         "date": "2025-07-09",
-        "portfolio": 10490.188915252686,
+        "portfolio": 10649.97889328003,
         "benchmark": 11977.488994440342,
         "cashInflationAdjusted": 10396.937210423102
       },
       {
         "date": "2025-07-10",
-        "portfolio": 10494.078884124756,
+        "portfolio": 10639.238887786865,
         "benchmark": 12001.143417367883,
         "cashInflationAdjusted": 10397.778643541873
       },
       {
         "date": "2025-07-11",
-        "portfolio": 10461.178859710693,
+        "portfolio": 10602.948879241943,
         "benchmark": 11947.190606237204,
         "cashInflationAdjusted": 10398.620144758552
       },
       {
         "date": "2025-07-14",
-        "portfolio": 10460.838932037354,
+        "portfolio": 10611.428951263428,
         "benchmark": 11963.81950546381,
         "cashInflationAdjusted": 10401.145057051162
       },
       {
         "date": "2025-07-15",
-        "portfolio": 10440.13896560669,
+        "portfolio": 10613.688976287842,
         "benchmark": 11897.651349484893,
         "cashInflationAdjusted": 10401.986830714597
       },
       {
         "date": "2025-07-16",
-        "portfolio": 10470.91898727417,
+        "portfolio": 10641.768993377686,
         "benchmark": 11956.790486536798,
         "cashInflationAdjusted": 10402.828672503503
       },
       {
         "date": "2025-07-17",
-        "portfolio": 10512.43893814087,
+        "portfolio": 10685.33899307251,
         "benchmark": 12001.332167852355,
         "cashInflationAdjusted": 10403.670582423394
       },
       {
         "date": "2025-07-18",
-        "portfolio": 10487.29887008667,
+        "portfolio": 10666.168880462646,
         "benchmark": 11967.774270627662,
         "cashInflationAdjusted": 10404.512560479781
       },
       {
         "date": "2025-07-21",
-        "portfolio": 10481.738842010498,
+        "portfolio": 10679.158809661865,
         "benchmark": 12007.13456082771,
         "cashInflationAdjusted": 10407.038903523078
       },
       {
         "date": "2025-07-22",
-        "portfolio": 10420.63896560669,
+        "portfolio": 10588.498950958252,
         "benchmark": 11999.982839382803,
         "cashInflationAdjusted": 10407.881154180604
       },
       {
         "date": "2025-07-23",
-        "portfolio": 10483.329029083252,
+        "portfolio": 10661.86902999878,
         "benchmark": 12069.364945659265,
         "cashInflationAdjusted": 10408.723473002206
       },
       {
         "date": "2025-07-24",
-        "portfolio": 10409.75898361206,
+        "portfolio": 10601.348964691162,
         "benchmark": 12013.45055185102,
         "cashInflationAdjusted": 10409.565859993398
       },
       {
         "date": "2025-07-25",
-        "portfolio": 10428.878986358643,
+        "portfolio": 10626.898975372314,
         "benchmark": 12053.20803973655,
         "cashInflationAdjusted": 10410.408315159695
       },
       {
         "date": "2025-07-28",
-        "portfolio": 10414.43893814087,
+        "portfolio": 10627.548908233643,
         "benchmark": 12066.268672371425,
         "cashInflationAdjusted": 10412.936089764418
       },
       {
         "date": "2025-07-29",
-        "portfolio": 10447.38886642456,
+        "portfolio": 10662.068920135498,
         "benchmark": 12063.699713166838,
         "cashInflationAdjusted": 10413.778817686325
       },
       {
         "date": "2025-07-30",
-        "portfolio": 10439.218906402588,
+        "portfolio": 10675.798900604248,
         "benchmark": 12031.578523573186,
         "cashInflationAdjusted": 10414.621613810932
       },
       {
         "date": "2025-07-31",
-        "portfolio": 10429.938983917236,
+        "portfolio": 10640.789028167725,
         "benchmark": 11909.051692155794,
         "cashInflationAdjusted": 10415.464478143762
       },
       {
         "date": "2025-08-01",
-        "portfolio": 10387.078922271729,
+        "portfolio": 10578.738971710205,
         "benchmark": 11786.844514934794,
         "cashInflationAdjusted": 10416.307410690328
       },
       {
         "date": "2025-08-04",
-        "portfolio": 10421.918926239014,
+        "portfolio": 10645.728923797607,
         "benchmark": 11933.99854937299,
         "cashInflationAdjusted": 10418.83661766767
       },
       {
         "date": "2025-08-05",
-        "portfolio": 10409.698902130127,
+        "portfolio": 10618.528881072998,
         "benchmark": 11851.170882332508,
         "cashInflationAdjusted": 10419.679823124407
       },
       {
         "date": "2025-08-06",
-        "portfolio": 10436.838939666748,
+        "portfolio": 10674.458965301514,
         "benchmark": 11930.786007158189,
         "cashInflationAdjusted": 10420.523096822488
       },
       {
         "date": "2025-08-07",
-        "portfolio": 10424.868938446045,
+        "portfolio": 10665.688976287842,
         "benchmark": 11899.167046255923,
         "cashInflationAdjusted": 10421.366438767436
       },
       {
         "date": "2025-08-08",
-        "portfolio": 10430.998905181885,
+        "portfolio": 10677.048915863037,
         "benchmark": 11986.306314715202,
         "cashInflationAdjusted": 10422.209848964781
       },
       {
         "date": "2025-08-11",
-        "portfolio": 10404.118961334229,
+        "portfolio": 10644.158946990967,
         "benchmark": 11955.917532687892,
         "cashInflationAdjusted": 10424.740489126407
       },
       {
         "date": "2025-08-12",
-        "portfolio": 10424.468929290771,
+        "portfolio": 10690.478908538818,
         "benchmark": 12070.479333723428,
         "cashInflationAdjusted": 10425.584172388564
       },
       {
         "date": "2025-08-13",
-        "portfolio": 10412.958995819092,
+        "portfolio": 10661.108989715576,
         "benchmark": 12110.284015517907,
         "cashInflationAdjusted": 10426.427923930736
       },
       {
         "date": "2025-08-14",
-        "portfolio": 10391.048969268799,
+        "portfolio": 10645.45901107788,
         "benchmark": 12123.262685643143,
         "cashInflationAdjusted": 10427.27174375845
       },
       {
         "date": "2025-08-15",
-        "portfolio": 10363.928852081299,
+        "portfolio": 10604.79885482788,
         "benchmark": 12150.411677005013,
         "cashInflationAdjusted": 10428.115631877234
       },
       {
         "date": "2025-08-18",
-        "portfolio": 10374.968868255615,
+        "portfolio": 10614.648906707764,
         "benchmark": 12154.148723235292,
         "cashInflationAdjusted": 10430.647706035263
       },
       {
         "date": "2025-08-19",
-        "portfolio": 10352.918926239014,
+        "portfolio": 10557.008953094482,
         "benchmark": 12101.78139652178,
         "cashInflationAdjusted": 10431.491867373592
       },
       {
         "date": "2025-08-20",
-        "portfolio": 10398.288883209229,
+        "portfolio": 10585.458950042725,
         "benchmark": 12109.175229136812,
         "cashInflationAdjusted": 10432.336097030628
       },
       {
         "date": "2025-08-21",
-        "portfolio": 10387.538944244385,
+        "portfolio": 10567.928951263428,
         "benchmark": 12055.30556494164,
         "cashInflationAdjusted": 10433.180395011901
       },
       {
         "date": "2025-08-22",
-        "portfolio": 10409.838924407959,
+        "portfolio": 10600.408931732178,
         "benchmark": 12201.967785535062,
         "cashInflationAdjusted": 10434.024761322937
       },
       {
         "date": "2025-08-25",
-        "portfolio": 10370.718914031982,
+        "portfolio": 10566.988948822021,
         "benchmark": 12135.483495342525,
         "cashInflationAdjusted": 10436.558270289948
       },
       {
         "date": "2025-08-26",
-        "portfolio": 10411.068981170654,
+        "portfolio": 10618.68900680542,
         "benchmark": 12176.775006506463,
         "cashInflationAdjusted": 10437.402909975353
       },
       {
         "date": "2025-08-27",
-        "portfolio": 10431.218921661377,
+        "portfolio": 10642.908931732178,
         "benchmark": 12192.18123141025,
         "cashInflationAdjusted": 10438.247618018177
       },
       {
         "date": "2025-08-28",
-        "portfolio": 10467.918949127197,
+        "portfolio": 10705.068935394287,
         "benchmark": 12227.910041577179,
         "cashInflationAdjusted": 10439.092394423955
       },
       {
         "date": "2025-08-29",
-        "portfolio": 10434.458934783936,
+        "portfolio": 10632.868999481201,
         "benchmark": 12169.386029325791,
         "cashInflationAdjusted": 10439.937239198218
       },
       {
         "date": "2025-09-02",
-        "portfolio": 10410.658924102783,
+        "portfolio": 10607.888912200928,
         "benchmark": 12124.445011312375,
         "cashInflationAdjusted": 10443.317302090787
       },
       {
         "date": "2025-09-03",
-        "portfolio": 10394.188915252686,
+        "portfolio": 10610.418956756592,
         "benchmark": 12172.767761638,
         "cashInflationAdjusted": 10444.16248879048
       },
       {
         "date": "2025-09-04",
-        "portfolio": 10412.17883682251,
+        "portfolio": 10640.268856048584,
         "benchmark": 12223.717316169528,
         "cashInflationAdjusted": 10445.007743891863
       },
       {
         "date": "2025-09-05",
-        "portfolio": 10382.048961639404,
+        "portfolio": 10704.289012908936,
         "benchmark": 12246.05045026277,
         "cashInflationAdjusted": 10445.853067400474
       },
       {
         "date": "2025-09-08",
-        "portfolio": 10392.128871917725,
+        "portfolio": 10749.028865814209,
         "benchmark": 12265.307948137955,
         "cashInflationAdjusted": 10448.389448425027
       },
       {
         "date": "2025-09-09",
-        "portfolio": 10411.078845977783,
+        "portfolio": 10737.268886566162,
         "benchmark": 12307.885186217318,
         "cashInflationAdjusted": 10449.235045617908
       },
       {
         "date": "2025-09-10",
-        "portfolio": 10613.77885055542,
+        "portfolio": 11031.278881072998,
         "benchmark": 12439.406589433773,
         "cashInflationAdjusted": 10450.080711245702
       },
       {
         "date": "2025-09-11",
-        "portfolio": 10608.168941497803,
+        "portfolio": 10991.87894821167,
         "benchmark": 12511.306413686361,
         "cashInflationAdjusted": 10450.926445313948
       },
       {
         "date": "2025-09-12",
-        "portfolio": 10537.368938446045,
+        "portfolio": 10926.548915863037,
         "benchmark": 12466.153903760207,
         "cashInflationAdjusted": 10451.772247828181
       },
       {
         "date": "2025-09-15",
-        "portfolio": 10572.18883895874,
+        "portfolio": 10974.378841400146,
         "benchmark": 12518.301435623784,
         "cashInflationAdjusted": 10454.310066102216
       },
       {
         "date": "2025-09-16",
-        "portfolio": 10580.47887802124,
+        "portfolio": 11003.218868255615,
         "benchmark": 12537.899497782651,
         "cashInflationAdjusted": 10455.156142455806
       },
       {
         "date": "2025-09-17",
-        "portfolio": 10586.978885650635,
+        "portfolio": 10968.028911590576,
         "benchmark": 12568.913904891582,
         "cashInflationAdjusted": 10456.002287283089
       },
       {
         "date": "2025-09-18",
-        "portfolio": 10611.078960418701,
+        "portfolio": 10958.068965911865,
         "benchmark": 12547.261003334957,
         "cashInflationAdjusted": 10456.848500589602
       },
       {
         "date": "2025-09-19",
-        "portfolio": 10648.488925933838,
+        "portfolio": 11005.478939056396,
         "benchmark": 12605.015876037594,
         "cashInflationAdjusted": 10457.694782380891
       },
       {
         "date": "2025-09-22",
-        "portfolio": 10683.398822784424,
+        "portfolio": 11071.98881149292,
         "benchmark": 12644.816133623473,
         "cashInflationAdjusted": 10460.23403871883
       },
       {
         "date": "2025-09-23",
-        "portfolio": 10659.538860321045,
+        "portfolio": 11038.70878982544,
         "benchmark": 12578.452016268924,
         "cashInflationAdjusted": 10461.080594504647
       },
       {
         "date": "2025-09-24",
-        "portfolio": 10628.668910980225,
+        "portfolio": 11013.448871612549,
         "benchmark": 12558.203414287373,
         "cashInflationAdjusted": 10461.927218802955
       },
       {
         "date": "2025-09-25",
-        "portfolio": 10629.70878982544,
+        "portfolio": 10981.348773956299,
         "benchmark": 12471.815326320127,
         "cashInflationAdjusted": 10462.7739116193
       },
       {
         "date": "2025-09-26",
-        "portfolio": 10652.908908843994,
+        "portfolio": 10995.828937530518,
         "benchmark": 12528.808571313968,
         "cashInflationAdjusted": 10463.620672959227
       },
       {
         "date": "2025-09-29",
-        "portfolio": 10631.32890701294,
+        "portfolio": 10939.038944244385,
         "benchmark": 12519.749424372505,
         "cashInflationAdjusted": 10466.161368175957
       },
       {
         "date": "2025-09-30",
-        "portfolio": 10671.798900604248,
+        "portfolio": 10980.248889923096,
         "benchmark": 12571.895915703324,
         "cashInflationAdjusted": 10467.008403665672
       },
       {
         "date": "2025-10-01",
-        "portfolio": 10721.478931427002,
+        "portfolio": 11039.038967132568,
         "benchmark": 12666.445549237087,
         "cashInflationAdjusted": 10467.855507706703
       },
       {
         "date": "2025-10-02",
-        "portfolio": 10693.258907318115,
+        "portfolio": 11021.658916473389,
         "benchmark": 12635.103601591218,
         "cashInflationAdjusted": 10468.702680304594
       },
       {
         "date": "2025-10-03",
-        "portfolio": 10696.128910064697,
+        "portfolio": 11036.648937225342,
         "benchmark": 12631.581571216733,
         "cashInflationAdjusted": 10469.549921464897
       },
       {
         "date": "2025-10-06",
-        "portfolio": 10746.748966217041,
+        "portfolio": 11098.6389503479,
         "benchmark": 12716.844910073685,
         "cashInflationAdjusted": 10472.09205637576
       },
       {
         "date": "2025-10-07",
-        "portfolio": 10742.498859405518,
+        "portfolio": 11089.868877410889,
         "benchmark": 12689.411033588558,
         "cashInflationAdjusted": 10472.939571841202
       },
       {
         "date": "2025-10-08",
-        "portfolio": 10747.208919525146,
+        "portfolio": 11128.078929901123,
         "benchmark": 12754.292610196393,
         "cashInflationAdjusted": 10473.787155896802
       },
       {
         "date": "2025-10-09",
-        "portfolio": 10705.538913726807,
+        "portfolio": 11087.828876495361,
         "benchmark": 12725.632441236092,
         "cashInflationAdjusted": 10474.63480854811
       },
       {
         "date": "2025-10-10",
-        "portfolio": 10549.808979034424,
+        "portfolio": 10879.868968963623,
         "benchmark": 12450.248994844185,
         "cashInflationAdjusted": 10475.482529800682
       },
       {
         "date": "2025-10-13",
-        "portfolio": 10638.95894241333,
+        "portfolio": 11057.878993988037,
         "benchmark": 12641.506909778225,
         "cashInflationAdjusted": 10478.02610522149
       },
       {
         "date": "2025-10-14",
-        "portfolio": 10638.62893295288,
+        "portfolio": 11003.998943328857,
         "benchmark": 12639.575502574007,
         "cashInflationAdjusted": 10478.874100934634
       },
       {
         "date": "2025-10-15",
-        "portfolio": 10691.988849639893,
+        "portfolio": 11037.468830108643,
         "benchmark": 12700.256017877598,
         "cashInflationAdjusted": 10479.722165276804
       },
       {
         "date": "2025-10-16",
-        "portfolio": 10664.79885482788,
+        "portfolio": 11043.058849334717,
         "benchmark": 12644.259493322734,
         "cashInflationAdjusted": 10480.570298253553
       },
       {
         "date": "2025-10-17",
-        "portfolio": 10678.96887588501,
+        "portfolio": 11003.338817596436,
         "benchmark": 12704.965022118622,
         "cashInflationAdjusted": 10481.418499870439
       },
       {
         "date": "2025-10-20",
-        "portfolio": 10703.558856964111,
+        "portfolio": 10992.608829498291,
         "benchmark": 12807.591767348666,
         "cashInflationAdjusted": 10483.963516617461
       },
       {
         "date": "2025-10-21",
-        "portfolio": 10730.008846282959,
+        "portfolio": 11042.648807525635,
         "benchmark": 12825.12886107434,
         "cashInflationAdjusted": 10484.811992850442
       },
       {
         "date": "2025-10-22",
-        "portfolio": 10767.268909454346,
+        "portfolio": 11098.948894500732,
         "benchmark": 12756.863045479458,
         "cashInflationAdjusted": 10485.66053775134
       },
       {
         "date": "2025-10-23",
-        "portfolio": 10793.138912200928,
+        "portfolio": 11148.868984222412,
         "benchmark": 12818.37302333275,
         "cashInflationAdjusted": 10486.509151325712
       },
       {
         "date": "2025-10-24",
-        "portfolio": 10901.138828277588,
+        "portfolio": 11256.348766326904,
         "benchmark": 12889.330252147907,
         "cashInflationAdjusted": 10487.357833579112
       },
       {
         "date": "2025-10-27",
-        "portfolio": 10963.51891708374,
+        "portfolio": 11312.828929901123,
         "benchmark": 13016.558721374744,
         "cashInflationAdjusted": 10489.904292469078
       },
       {
         "date": "2025-10-28",
-        "portfolio": 10977.848918914795,
+        "portfolio": 11345.368900299072,
         "benchmark": 13021.042563998244,
         "cashInflationAdjusted": 10490.753249494186
       },
       {
         "date": "2025-10-29",
-        "portfolio": 10945.66891860962,
+        "portfolio": 11322.38886642456,
         "benchmark": 12951.208915838177,
         "cashInflationAdjusted": 10491.602275226121
       },
       {
         "date": "2025-10-30",
-        "portfolio": 10933.518985748291,
+        "portfolio": 11223.059024810791,
         "benchmark": 12857.525417509787,
         "cashInflationAdjusted": 10492.451369670443
       },
       {
         "date": "2025-10-31",
-        "portfolio": 10911.01891708374,
+        "portfolio": 11203.6589012146,
         "benchmark": 12900.200009628166,
         "cashInflationAdjusted": 10493.300532832714
       },
       {
         "date": "2025-11-03",
-        "portfolio": 10884.118938446045,
+        "portfolio": 11146.098903656006,
         "benchmark": 12870.692677311461,
         "cashInflationAdjusted": 10495.848434682823
       },
       {
         "date": "2025-11-04",
-        "portfolio": 10815.898975372314,
+        "portfolio": 11047.688953399658,
         "benchmark": 12756.55665332017,
         "cashInflationAdjusted": 10496.6978727725
       },
       {
         "date": "2025-11-05",
-        "portfolio": 10830.788875579834,
+        "portfolio": 11069.718891143799,
         "benchmark": 12833.768944513246,
         "cashInflationAdjusted": 10497.547379607939
       },
       {
         "date": "2025-11-06",
-        "portfolio": 10835.528995513916,
+        "portfolio": 11051.459003448486,
         "benchmark": 12721.168441779917,
         "cashInflationAdjusted": 10498.396955194698
       },
       {
         "date": "2025-11-07",
-        "portfolio": 10815.888912200928,
+        "portfolio": 11047.228916168213,
         "benchmark": 12705.525396428726,
         "cashInflationAdjusted": 10499.246599538346
       },
       {
         "date": "2025-11-10",
-        "portfolio": 10893.718921661377,
+        "portfolio": 11132.47896194458,
         "benchmark": 12863.051658461796,
         "cashInflationAdjusted": 10501.795945166255
       },
       {
         "date": "2025-11-11",
-        "portfolio": 10914.538890838623,
+        "portfolio": 11132.508853912354,
         "benchmark": 12942.062197861427,
         "cashInflationAdjusted": 10502.645864593098
       },
       {
         "date": "2025-11-12",
-        "portfolio": 10935.47896194458,
+        "portfolio": 11125.129024505615,
         "benchmark": 12980.033600627276,
         "cashInflationAdjusted": 10503.495852804659
       },
       {
         "date": "2025-11-13",
-        "portfolio": 10868.40888595581,
+        "portfolio": 11036.028942108154,
         "benchmark": 12806.881007879963,
         "cashInflationAdjusted": 10504.345909806498
       },
       {
         "date": "2025-11-14",
-        "portfolio": 10897.368976593018,
+        "portfolio": 11095.408977508545,
         "benchmark": 12790.193844901838,
         "cashInflationAdjusted": 10505.196035604185
       },
       {
         "date": "2025-11-17",
-        "portfolio": 10858.068935394287,
+        "portfolio": 11031.23896408081,
         "benchmark": 12709.285254279674,
         "cashInflationAdjusted": 10507.746825828017
       },
       {
         "date": "2025-11-18",
-        "portfolio": 10818.718982696533,
+        "portfolio": 10996.459003448486,
         "benchmark": 12638.318434311028,
         "cashInflationAdjusted": 10508.59722686478
       },
       {
         "date": "2025-11-19",
-        "portfolio": 10848.388942718506,
+        "portfolio": 11026.63896560669,
         "benchmark": 12657.222881494628,
         "cashInflationAdjusted": 10509.447696725232
       },
       {
         "date": "2025-11-20",
-        "portfolio": 10742.128910064697,
+        "portfolio": 10889.308879852295,
         "benchmark": 12503.191906099231,
         "cashInflationAdjusted": 10510.298235414948
       },
       {
         "date": "2025-11-21",
-        "portfolio": 10761.968898773193,
+        "portfolio": 10837.658893585205,
         "benchmark": 12606.747231542617,
         "cashInflationAdjusted": 10511.148842939492
       },
       {
         "date": "2025-11-24",
-        "portfolio": 10871.348865509033,
+        "portfolio": 10989.198902130127,
         "benchmark": 12763.963431217937,
         "cashInflationAdjusted": 10513.701078577833
       },
       {
         "date": "2025-11-25",
-        "portfolio": 10886.368923187256,
+        "portfolio": 10982.868923187256,
         "benchmark": 12880.978922773633,
         "cashInflationAdjusted": 10514.551961497418
       },
       {
         "date": "2025-11-26",
-        "portfolio": 10915.208965301514,
+        "portfolio": 11063.058925628662,
         "benchmark": 12953.589351894065,
         "cashInflationAdjusted": 10515.402913279695
       },
       {
         "date": "2025-11-28",
-        "portfolio": 10970.558902740479,
+        "portfolio": 11127.918872833252,
         "benchmark": 13027.193441468278,
         "cashInflationAdjusted": 10517.105023454611
       },
       {
         "date": "2025-12-01",
-        "portfolio": 10870.128993988037,
+        "portfolio": 10999.278911590576,
         "benchmark": 12925.297144819328,
         "cashInflationAdjusted": 10519.658705326508
       },
       {
         "date": "2025-12-02",
-        "portfolio": 10864.348934173584,
+        "portfolio": 10975.31897354126,
         "benchmark": 12928.989645707552,
         "cashInflationAdjusted": 10520.510070401979
       },
       {
         "date": "2025-12-03",
-        "portfolio": 10910.718914031982,
+        "portfolio": 11025.72887802124,
         "benchmark": 13032.880229455941,
         "cashInflationAdjusted": 10521.361504379161
       },
       {
         "date": "2025-12-04",
-        "portfolio": 10948.58890914917,
+        "portfolio": 11083.698909759521,
         "benchmark": 13011.688692900248,
         "cashInflationAdjusted": 10522.21300726363
       },
       {
         "date": "2025-12-05",
-        "portfolio": 10966.588954925537,
+        "portfolio": 11119.108974456787,
         "benchmark": 13033.414279338804,
         "cashInflationAdjusted": 10523.064579060965
       },
       {
         "date": "2025-12-08",
-        "portfolio": 10976.858936309814,
+        "portfolio": 11169.508953094482,
         "benchmark": 12934.909382507298,
         "cashInflationAdjusted": 10525.619707985932
       },
       {
         "date": "2025-12-09",
-        "portfolio": 11004.91891860962,
+        "portfolio": 11222.808933258057,
         "benchmark": 12929.770538984047,
         "cashInflationAdjusted": 10526.471555490501
       },
       {
         "date": "2025-12-10",
-        "portfolio": 11050.698932647705,
+        "portfolio": 11286.96894454956,
         "benchmark": 13032.055331236172,
         "cashInflationAdjusted": 10527.323471935828
       },
       {
         "date": "2025-12-11",
-        "portfolio": 10988.898845672607,
+        "portfolio": 11181.738857269287,
         "benchmark": 13036.040247066821,
         "cashInflationAdjusted": 10528.175457327487
       },
       {
         "date": "2025-12-12",
-        "portfolio": 10902.808948516846,
+        "portfolio": 10985.768924713135,
         "benchmark": 12963.89104109675,
         "cashInflationAdjusted": 10529.02751167106
       },
       {
         "date": "2025-12-15",
-        "portfolio": 10900.428958892822,
+        "portfolio": 10931.034589691162,
         "benchmark": 12974.626153500467,
         "cashInflationAdjusted": 10531.584088469077
       },
       {
         "date": "2025-12-16",
-        "portfolio": 10816.938915252686,
+        "portfolio": 10822.364519042969,
         "benchmark": 12940.607367949959,
         "cashInflationAdjusted": 10532.436418676116
       },
       {
         "date": "2025-12-17",
-        "portfolio": 10724.778987884521,
+        "portfolio": 10730.57463256836,
         "benchmark": 12812.300263918543,
         "cashInflationAdjusted": 10533.288817862978
       },
       {
         "date": "2025-12-18",
-        "portfolio": 10753.548885345459,
+        "portfolio": 10761.894487304688,
         "benchmark": 12865.599421917483,
         "cashInflationAdjusted": 10534.141286035241
       },
       {
         "date": "2025-12-19",
-        "portfolio": 10824.508953094482,
+        "portfolio": 10844.064592285156,
         "benchmark": 12958.862862843729,
         "cashInflationAdjusted": 10534.993823198492
       },
       {
         "date": "2025-12-22",
-        "portfolio": 10866.028957366943,
+        "portfolio": 10900.824571533203,
         "benchmark": 13035.526556458168,
         "cashInflationAdjusted": 10537.551848689998
       },
       {
         "date": "2025-12-23",
-        "portfolio": 10872.628818511963,
+        "portfolio": 10919.944417877197,
         "benchmark": 13067.897718371096,
         "cashInflationAdjusted": 10538.404661873034
       },
       {
         "date": "2025-12-24",
-        "portfolio": 10894.738971710205,
+        "portfolio": 10942.974607391357,
         "benchmark": 13117.793067469805,
         "cashInflationAdjusted": 10539.257544074975
       },
       {
         "date": "2025-12-26",
-        "portfolio": 10877.11893081665,
+        "portfolio": 10921.134557647705,
         "benchmark": 13107.309293940763,
         "cashInflationAdjusted": 10540.96351555793
       },
       {
         "date": "2025-12-29",
-        "portfolio": 10852.908924102783,
+        "portfolio": 10904.884542388916,
         "benchmark": 13059.593394362504,
         "cashInflationAdjusted": 10543.522990563835
       },
       {
         "date": "2025-12-30",
-        "portfolio": 10824.088886260986,
+        "portfolio": 10878.494466705322,
         "benchmark": 13043.967395985617,
         "cashInflationAdjusted": 10544.376286996547
       },
       {
         "date": "2025-12-31",
-        "portfolio": 10770.62886428833,
+        "portfolio": 10817.654432220459,
         "benchmark": 12963.219956503983,
         "cashInflationAdjusted": 10545.229652487273
       },
       {
         "date": "2026-01-02",
-        "portfolio": 10791.238994598389,
+        "portfolio": 10864.914636535645,
         "benchmark": 12950.156475843734,
         "cashInflationAdjusted": 10546.936590665142
       },
       {
         "date": "2026-01-05",
-        "portfolio": 10821.698963165283,
+        "portfolio": 10924.02460281372,
         "benchmark": 13001.782151713769,
         "cashInflationAdjusted": 10549.497516006815
       },
       {
         "date": "2026-01-06",
-        "portfolio": 10831.71886062622,
+        "portfolio": 10899.294477386475,
         "benchmark": 13061.121477207334,
         "cashInflationAdjusted": 10550.351295963037
       },
       {
         "date": "2026-01-07",
-        "portfolio": 10782.818943023682,
+        "portfolio": 10816.024541778565,
         "benchmark": 13035.329244278173,
         "cashInflationAdjusted": 10551.205145016409
       },
       {
         "date": "2026-01-08",
-        "portfolio": 10832.408954620361,
+        "portfolio": 10911.784604949951,
         "benchmark": 13071.71293083859,
         "cashInflationAdjusted": 10552.05906317252
       },
       {
         "date": "2026-01-09",
-        "portfolio": 10858.938953399658,
+        "portfolio": 10961.514577789307,
         "benchmark": 13150.058341976306,
         "cashInflationAdjusted": 10552.91305043697
       },
       {
         "date": "2026-01-12",
-        "portfolio": 10934.648937225342,
+        "portfolio": 11050.854555053711,
         "benchmark": 13206.801749289058,
         "cashInflationAdjusted": 10555.475426936251
       },
       {
         "date": "2026-01-13",
-        "portfolio": 10952.888935089111,
+        "portfolio": 11093.064557952881,
         "benchmark": 13163.642510910659,
         "cashInflationAdjusted": 10556.329690689974
       },
       {
         "date": "2026-01-14",
-        "portfolio": 10978.978923797607,
+        "portfolio": 11149.554506225586,
         "benchmark": 13132.767909586899,
         "cashInflationAdjusted": 10557.18402358
       },
       {
         "date": "2026-01-15",
-        "portfolio": 10926.54903793335,
+        "portfolio": 11091.21468536377,
         "benchmark": 13095.79618552695,
         "cashInflationAdjusted": 10558.038425611925
       },
       {
         "date": "2026-01-16",
-        "portfolio": 10946.229022979736,
+        "portfolio": 11118.21462814331,
         "benchmark": 13105.024170008852,
         "cashInflationAdjusted": 10558.892896791345
       },
       {
         "date": "2026-01-20",
-        "portfolio": 10763.65896987915,
+        "portfolio": 10910.134641571045,
         "benchmark": 12859.218945882525,
         "cashInflationAdjusted": 10562.31147309591
       },
       {
         "date": "2026-01-21",
-        "portfolio": 10851.509006500244,
+        "portfolio": 11028.154638214111,
         "benchmark": 13009.166359351197,
         "cashInflationAdjusted": 10563.166290096757
       },
       {
         "date": "2026-01-22",
-        "portfolio": 10869.68900680542,
+        "portfolio": 11043.974634094238,
         "benchmark": 13078.494651718636,
         "cashInflationAdjusted": 10564.021176278684
       },
       {
         "date": "2026-01-23",
-        "portfolio": 10847.108875274658,
+        "portfolio": 11024.984487457275,
         "benchmark": 13082.076654005055,
         "cashInflationAdjusted": 10564.87613164729
       },
       {
         "date": "2026-01-26",
-        "portfolio": 10905.558986663818,
+        "portfolio": 11090.324602050781,
         "benchmark": 13143.887638978767,
         "cashInflationAdjusted": 10567.441412929169
       },
       {
         "date": "2026-01-27",
-        "portfolio": 10980.418827056885,
+        "portfolio": 11193.85444442749,
         "benchmark": 13141.073988681861,
         "cashInflationAdjusted": 10568.296645100481
       },
       {
         "date": "2026-01-28",
-        "portfolio": 10971.948986053467,
+        "portfolio": 11191.154649658203,
         "benchmark": 13109.610647747713,
         "cashInflationAdjusted": 10569.151946486478
       },
       {
         "date": "2026-01-29",
-        "portfolio": 11046.488956451416,
+        "portfolio": 11291.47456161499,
         "benchmark": 13129.616312627139,
         "cashInflationAdjusted": 10570.007317092752
       },
       {
         "date": "2026-01-30",
-        "portfolio": 11090.338939666748,
+        "portfolio": 11343.8745211792,
         "benchmark": 13132.194637503708,
         "cashInflationAdjusted": 10570.862756924907
       },
       {
         "date": "2026-02-02",
-        "portfolio": 11216.218891143799,
+        "portfolio": 11468.414472503662,
         "benchmark": 13234.112536843293,
         "cashInflationAdjusted": 10573.429491832705
       },
       {
         "date": "2026-02-03",
-        "portfolio": 11250.848964691162,
+        "portfolio": 11544.714555664063,
         "benchmark": 13144.251335730876,
         "cashInflationAdjusted": 10574.285208624424
       },
       {
         "date": "2026-02-04",
-        "portfolio": 11168.818950653076,
+        "portfolio": 11486.294557495117,
         "benchmark": 13104.91581253576,
         "cashInflationAdjusted": 10575.14099467004
       },
       {
         "date": "2026-02-05",
-        "portfolio": 11155.508968353271,
+        "portfolio": 11455.094606323242,
         "benchmark": 12972.035397097592,
         "cashInflationAdjusted": 10575.996849975165
       },
       {
         "date": "2026-02-06",
-        "portfolio": 11296.028858184814,
+        "portfolio": 11617.024488372803,
         "benchmark": 13192.341398738574,
         "cashInflationAdjusted": 10576.852774545398
       },
       {
         "date": "2026-02-09",
-        "portfolio": 11286.7389793396,
+        "portfolio": 11613.764665527344,
         "benchmark": 13212.424017296196,
         "cashInflationAdjusted": 10579.420963902814
       },
       {
         "date": "2026-02-10",
-        "portfolio": 11218.908939361572,
+        "portfolio": 11537.394514007568,
         "benchmark": 13177.092432827898,
         "cashInflationAdjusted": 10580.277165589549
       },
       {
         "date": "2026-02-11",
-        "portfolio": 11148.598850250244,
+        "portfolio": 11493.794439239502,
         "benchmark": 13146.248631391018,
         "cashInflationAdjusted": 10581.133436569426
       },
       {
         "date": "2026-02-12",
-        "portfolio": 10972.558895111084,
+        "portfolio": 11268.804475708008,
         "benchmark": 12996.67893411858,
         "cashInflationAdjusted": 10581.989776848053
       },
       {
         "date": "2026-02-13",
-        "portfolio": 10976.908870697021,
+        "portfolio": 11247.684465332031,
         "benchmark": 13007.261060074336,
         "cashInflationAdjusted": 10582.84618643104
       },
       {
         "date": "2026-02-17",
-        "portfolio": 10927.00898361206,
+        "portfolio": 11187.034624023438,
         "benchmark": 12944.429410467827,
         "cashInflationAdjusted": 10586.272517918762
       },
       {
         "date": "2026-02-18",
-        "portfolio": 10977.858951568604,
+        "portfolio": 11276.24451248169,
         "benchmark": 12987.601809852746,
         "cashInflationAdjusted": 10587.129274107687
       },
       {
         "date": "2026-02-19",
-        "portfolio": 10946.51893234253,
+        "portfolio": 11245.9145602417,
         "benchmark": 12942.575674278265,
         "cashInflationAdjusted": 10587.986099634632
       },
       {
         "date": "2026-02-20",
-        "portfolio": 10978.168926239014,
+        "portfolio": 11264.834535522461,
         "benchmark": 12992.72978634579,
         "cashInflationAdjusted": 10588.842994505208
       },
       {
         "date": "2026-02-23",
-        "portfolio": 10844.428867340088,
+        "portfolio": 11143.724431915283,
         "benchmark": 12882.213980626828,
         "cashInflationAdjusted": 10591.414095234839
       },
       {
         "date": "2026-02-24",
-        "portfolio": 10857.758968353271,
+        "portfolio": 11146.324571533203,
         "benchmark": 12947.717286350864,
         "cashInflationAdjusted": 10592.271267536062
       },
       {
         "date": "2026-02-25",
-        "portfolio": 10905.738872528076,
+        "portfolio": 11193.834474487305,
         "benchmark": 13015.275565258335,
         "cashInflationAdjusted": 10593.12850920898
       },
       {
         "date": "2026-02-26",
-        "portfolio": 10868.49889755249,
+        "portfolio": 11150.964494628906,
         "benchmark": 12950.607436095484,
         "cashInflationAdjusted": 10593.985820259208
       },
       {
         "date": "2026-02-27",
-        "portfolio": 10944.518924713135,
+        "portfolio": 11253.964536590576,
         "benchmark": 13046.953052782763,
         "cashInflationAdjusted": 10594.843200692363
       },
       {
         "date": "2026-03-02",
-        "portfolio": 10966.028865814209,
+        "portfolio": 11298.844499511719,
         "benchmark": 12996.98716609343,
         "cashInflationAdjusted": 10597.415758345525
       },
       {
         "date": "2026-03-03",
-        "portfolio": 10914.768970489502,
+        "portfolio": 11217.034604949951,
         "benchmark": 12899.2952119098,
         "cashInflationAdjusted": 10598.273416366532
       },
       {
         "date": "2026-03-04",
-        "portfolio": 10967.269054412842,
+        "portfolio": 11256.284730834961,
         "benchmark": 12980.154940762008,
         "cashInflationAdjusted": 10599.131143798546
       },
       {
         "date": "2026-03-05",
-        "portfolio": 10876.758922576904,
+        "portfolio": 11156.80451385498,
         "benchmark": 12875.45469148943,
         "cashInflationAdjusted": 10599.988940647183
       },
       {
         "date": "2026-03-06",
-        "portfolio": 10857.348896026611,
+        "portfolio": 11148.714536590576,
         "benchmark": 12791.034824179325,
         "cashInflationAdjusted": 10600.84680691806
       },
       {
         "date": "2026-03-09",
-        "portfolio": 10838.00889968872,
+        "portfolio": 11133.644521636963,
         "benchmark": 12866.629260906186,
         "cashInflationAdjusted": 10603.420822320322
       },
       {
         "date": "2026-03-10",
-        "portfolio": 10845.01893234253,
+        "portfolio": 11125.53459350586,
         "benchmark": 12845.122574989113,
         "cashInflationAdjusted": 10604.278966336351
       },
       {
         "date": "2026-03-11",
-        "portfolio": 10862.4089012146,
+        "portfolio": 11166.89454071045,
         "benchmark": 12835.032475290263,
         "cashInflationAdjusted": 10605.137179802716
       },
       {
         "date": "2026-03-12",
-        "portfolio": 10784.75883102417,
+        "portfolio": 11087.014421386719,
         "benchmark": 12673.965886167569,
         "cashInflationAdjusted": 10605.995462725039
       },
       {
         "date": "2026-03-13",
-        "portfolio": 10784.1389503479,
+        "portfolio": 11107.044546051025,
         "benchmark": 12609.253215417859,
         "cashInflationAdjusted": 10606.853815108943
       },
       {
         "date": "2026-03-16",
-        "portfolio": 10834.908962249756,
+        "portfolio": 11168.944555206299,
         "benchmark": 12706.51397093995,
         "cashInflationAdjusted": 10609.429289086343
       },
       {
         "date": "2026-03-17",
-        "portfolio": 10816.128963470459,
+        "portfolio": 11140.443212432861,
         "benchmark": 12683.456104454774,
         "cashInflationAdjusted": 10610.287919372782
       },
       {
         "date": "2026-03-18",
-        "portfolio": 10770.138942718506,
+        "portfolio": 11060.566877288818,
         "benchmark": 12476.22621629613,
         "cashInflationAdjusted": 10611.146619148914
       },
       {
         "date": "2026-03-19",
-        "portfolio": 10765.579021453857,
+        "portfolio": 11042.25018875122,
         "benchmark": 12442.37103621605,
         "cashInflationAdjusted": 10612.00538842036
       },
       {
         "date": "2026-03-20",
-        "portfolio": 10724.338954925537,
+        "portfolio": 10980.565626068115,
         "benchmark": 12286.42529949906,
         "cashInflationAdjusted": 10612.864227192746
       },
       {
         "date": "2026-03-23",
-        "portfolio": 10750.779079437256,
+        "portfolio": 11016.423070831299,
         "benchmark": 12397.243795550989,
         "cashInflationAdjusted": 10615.441160571792
       },
       {
         "date": "2026-03-24",
-        "portfolio": 10799.70901107788,
+        "portfolio": 11085.772542877197,
         "benchmark": 12343.033191148692,
         "cashInflationAdjusted": 10616.300277404189
       },
       {
         "date": "2026-03-25",
-        "portfolio": 10821.748928070068,
+        "portfolio": 11116.033986968994,
         "benchmark": 12431.322128964306,
         "cashInflationAdjusted": 10617.159463765654
       },
       {
         "date": "2026-03-26",
-        "portfolio": 10822.199031829834,
+        "portfolio": 11117.863645477295,
         "benchmark": 12294.191184837608,
         "cashInflationAdjusted": 10618.018719661817
       },
       {
         "date": "2026-03-27",
-        "portfolio": 10825.248973846436,
+        "portfolio": 11149.353712005615,
         "benchmark": 12110.644973044855,
         "cashInflationAdjusted": 10618.8780450983
       },
       {
         "date": "2026-03-30",
-        "portfolio": 10797.569026947021,
+        "portfolio": 11125.868787689209,
         "benchmark": 12127.615267998393,
         "cashInflationAdjusted": 10621.456438705967
       },
       {
         "date": "2026-03-31",
-        "portfolio": 10818.238887786865,
+        "portfolio": 11156.617452545166,
         "benchmark": 12396.587424765024,
         "cashInflationAdjusted": 10622.316042360026
       },
       {
         "date": "2026-04-01",
-        "portfolio": 10767.628963470459,
+        "portfolio": 11063.629148406982,
         "benchmark": 12414.217420212026,
         "cashInflationAdjusted": 10623.17571558255
       },
       {
         "date": "2026-04-02",
-        "portfolio": 10803.698970794678,
+        "portfolio": 11103.301114959717,
         "benchmark": 12418.445589467345,
         "cashInflationAdjusted": 10624.035458379172
       },
       {
         "date": "2026-04-06",
-        "portfolio": 10843.149013519287,
+        "portfolio": 11162.550153656006,
         "benchmark": 12448.376914890387,
         "cashInflationAdjusted": 10627.475125419256
       },
       {
         "date": "2026-04-07",
-        "portfolio": 10812.298992156982,
+        "portfolio": 11106.613965911865,
         "benchmark": 12436.201853883049,
         "cashInflationAdjusted": 10628.335216170835
       },
       {
         "date": "2026-04-08",
-        "portfolio": 10858.798961639404,
+        "portfolio": 11161.395605010986,
         "benchmark": 12685.114960564559,
         "cashInflationAdjusted": 10629.1953765303
       },
       {
         "date": "2026-04-09",
-        "portfolio": 10857.988994598389,
+        "portfolio": 11175.69575302124,
         "benchmark": 12742.841338980652,
         "cashInflationAdjusted": 10630.05560650329
       },
       {
         "date": "2026-04-10",
-        "portfolio": 10801.73896408081,
+        "portfolio": 11086.236234588623,
         "benchmark": 12691.150867226455,
         "cashInflationAdjusted": 10630.915906095433
       },
       {
         "date": "2026-04-13",
-        "portfolio": 10795.019008636475,
+        "portfolio": 11063.139814300537,
         "benchmark": 12808.376561294177,
         "cashInflationAdjusted": 10633.497222643142
       },
       {
         "date": "2026-04-14",
-        "portfolio": 10783.939052581787,
+        "portfolio": 11033.020856781006,
         "benchmark": 12921.742447946464,
         "cashInflationAdjusted": 10634.357800768257
       },
       {
         "date": "2026-04-15",
-        "portfolio": 10744.379009246826,
+        "portfolio": 10975.768278045654,
         "benchmark": 13018.866609205837,
         "cashInflationAdjusted": 10635.218448540703
       },
       {
         "date": "2026-04-16",
-        "portfolio": 10781.648983001709,
+        "portfolio": 11019.934240264893,
         "benchmark": 13059.355926168893,
         "cashInflationAdjusted": 10636.079165966117
       },
       {
         "date": "2026-04-17",
-        "portfolio": 10784.088985443115,
+        "portfolio": 11010.150953216553,
         "benchmark": 13167.97849459816,
         "cashInflationAdjusted": 10636.939953050138
       },
       {
         "date": "2026-04-20",
-        "portfolio": 10794.69892501831,
+        "portfolio": 11014.389264984131,
         "benchmark": 13115.824162136323,
         "cashInflationAdjusted": 10639.522732310206
       },
       {
         "date": "2026-04-21",
-        "portfolio": 10781.198970794678,
+        "portfolio": 10960.825857086182,
         "benchmark": 13024.574602741039,
         "cashInflationAdjusted": 10640.38379808503
       },
       {
         "date": "2026-04-22",
-        "portfolio": 10755.449031829834,
+        "portfolio": 10926.426481170654,
         "benchmark": 13125.586735227136,
         "cashInflationAdjusted": 10641.244933546648
       },
       {
         "date": "2026-04-23",
-        "portfolio": 10767.96894454956,
+        "portfolio": 10946.147237701416,
         "benchmark": 13110.280877007664,
         "cashInflationAdjusted": 10642.106138700705
       },
       {
         "date": "2026-04-24",
-        "portfolio": 10714.419017791748,
+        "portfolio": 10867.383207244873,
         "benchmark": 13136.787063214018,
         "cashInflationAdjusted": 10642.96741355284
       },
       {
         "date": "2026-04-27",
-        "portfolio": 10674.529033660889,
+        "portfolio": 10803.744039459229,
         "benchmark": 13088.18028437286,
         "cashInflationAdjusted": 10645.55165635412
       },
       {
         "date": "2026-04-28",
-        "portfolio": 10700.918895721436,
+        "portfolio": 10869.349653167725,
         "benchmark": 13077.857815978457,
         "cashInflationAdjusted": 10646.413210054978
       },
       {
         "date": "2026-04-29",
-        "portfolio": 10745.648906707764,
+        "portfolio": 10930.203168792725,
         "benchmark": 13091.65580013957,
         "cashInflationAdjusted": 10647.27483348212
       },
       {
         "date": "2026-04-30",
-        "portfolio": 10825.239009857178,
+        "portfolio": 11032.716398162842,
         "benchmark": 13328.369837287824,
         "cashInflationAdjusted": 10648.136526641194
       },
       {
         "date": "2026-05-01",
-        "portfolio": 10794.139064788818,
+        "portfolio": 10967.217946929932,
         "benchmark": 13337.110978698895,
         "cashInflationAdjusted": 10648.998289537838
       },
       {
         "date": "2026-05-04",
-        "portfolio": 10784.69892501831,
+        "portfolio": 10944.45398513794,
         "benchmark": 13244.992938298286,
         "cashInflationAdjusted": 10651.583996709653
       },
       {
         "date": "2026-05-05",
-        "portfolio": 10817.23896408081,
+        "portfolio": 10992.022336883545,
         "benchmark": 13330.946552781803,
         "cashInflationAdjusted": 10652.44603861303
       },
       {
         "date": "2026-05-06",
-        "portfolio": 10754.109050750732,
+        "portfolio": 10923.203199310303,
         "benchmark": 13489.407523223339,
         "cashInflationAdjusted": 10653.308150282206
       },
       {
         "date": "2026-05-07",
-        "portfolio": 10741.618984222412,
+        "portfolio": 10889.526060028076,
         "benchmark": 13475.500839960325,
         "cashInflationAdjusted": 10654.170331722826
       },
       {
         "date": "2026-05-08",
-        "portfolio": 10774.398937225342,
+        "portfolio": 10904.318303985596,
         "benchmark": 13562.150388414104,
         "cashInflationAdjusted": 10655.032582940534
       },
       {
         "date": "2026-05-11",
-        "portfolio": 10810.14896774292,
+        "portfolio": 10987.052495880127,
         "benchmark": 13591.173673089395,
         "cashInflationAdjusted": 10657.619755312668
       },
       {
         "date": "2026-05-12",
-        "portfolio": 10855.359050750732,
+        "portfolio": 11056.11707107544,
         "benchmark": 13577.916045865457,
         "cashInflationAdjusted": 10658.48228569521
       },
       {
         "date": "2026-05-13",
-        "portfolio": 10897.629070281982,
+        "portfolio": 11105.03054611206,
         "benchmark": 13660.780838587783,
         "cashInflationAdjusted": 10659.344885883082
       },
       {
         "date": "2026-05-14",
-        "portfolio": 11061.05897140503,
+        "portfolio": 11273.026952667236,
         "benchmark": 13788.802030373236,
         "cashInflationAdjusted": 10660.20755588193
       },
       {
         "date": "2026-05-15",
-        "portfolio": 11091.76893234253,
+        "portfolio": 11308.519925994873,
         "benchmark": 13650.4490175391,
         "cashInflationAdjusted": 10661.070295697413
       },
       {
         "date": "2026-05-18",
-        "portfolio": 11164.578914642334,
+        "portfolio": 11414.839147491455,
         "benchmark": 13695.127804461963,
         "cashInflationAdjusted": 10663.65893410013
       },
       {
         "date": "2026-05-19",
-        "portfolio": 11138.158962249756,
+        "portfolio": 11410.881368560791,
         "benchmark": 13623.00426641238,
         "cashInflationAdjusted": 10664.521953238633
       },
       {
         "date": "2026-05-20",
-        "portfolio": 11060.059032440186,
+        "portfolio": 11290.914876861572,
         "benchmark": 13682.721446310048,
         "cashInflationAdjusted": 10665.385042222022
       },
       {
         "date": "2026-05-21",
-        "portfolio": 11053.428874969482,
+        "portfolio": 11287.059850616455,
         "benchmark": 13702.271486005951,
         "cashInflationAdjusted": 10666.248201055947
       },
       {
         "date": "2026-05-22",
-        "portfolio": 11088.838970184326,
+        "portfolio": 11333.141836090088,
         "benchmark": 13799.305182652932,
         "cashInflationAdjusted": 10667.111429746066
       },
       {
         "date": "2026-05-26",
-        "portfolio": 10999.888988494873,
+        "portfolio": 11214.832448883057,
         "benchmark": 13800.482677046257,
         "cashInflationAdjusted": 10670.56504318152
       },
       {
         "date": "2026-05-27",
-        "portfolio": 10997.718914031982,
+        "portfolio": 11204.695806427002,
         "benchmark": 13801.652901616091,
         "cashInflationAdjusted": 10671.428621237403
       },
       {
         "date": "2026-05-28",
-        "portfolio": 10992.169033050537,
+        "portfolio": 11192.02746383667,
         "benchmark": 13902.559517689464,
         "cashInflationAdjusted": 10672.292269183403
       },
       {
         "date": "2026-05-29",
-        "portfolio": 10972.378993988037,
+        "portfolio": 11159.861341400147,
         "benchmark": 13950.009835571202,
         "cashInflationAdjusted": 10673.15598702518
       },
       {
         "date": "2026-06-01",
-        "portfolio": 10965.089046478271,
+        "portfolio": 11153.372709197998,
         "benchmark": 13908.32140539499,
         "cashInflationAdjusted": 10675.74755998173
       },
       {
         "date": "2026-06-02",
-        "portfolio": 11041.21894454956,
+        "portfolio": 11221.97479812622,
         "benchmark": 13928.253323313744,
         "cashInflationAdjusted": 10676.61155746318
       },
       {
         "date": "2026-06-03",
-        "portfolio": 11058.329006195068,
+        "portfolio": 11245.427350921631,
         "benchmark": 13861.312880995456,
         "cashInflationAdjusted": 10677.475624868694
       },
       {
         "date": "2026-06-04",
-        "portfolio": 11142.378963470459,
+        "portfolio": 11323.989110870361,
         "benchmark": 13905.122307174976,
         "cashInflationAdjusted": 10678.339762203928
       },
       {
         "date": "2026-06-05",
-        "portfolio": 11053.708980560303,
+        "portfolio": 11240.72124282837,
         "benchmark": 13601.560638033685,
         "cashInflationAdjusted": 10679.203969474542
       },
       {
         "date": "2026-06-08",
-        "portfolio": 11086.04903793335,
+        "portfolio": 11272.249647064209,
         "benchmark": 13620.788876683584,
         "cashInflationAdjusted": 10681.797010955284
       },
       {
         "date": "2026-06-09",
-        "portfolio": 11046.548961639404,
+        "portfolio": 11239.81994430542,
         "benchmark": 13586.60120181193,
         "cashInflationAdjusted": 10682.66149802403
       },
       {
         "date": "2026-06-10",
-        "portfolio": 11040.899044036865,
+        "portfolio": 11224.822164459229,
         "benchmark": 13385.05614728437,
         "cashInflationAdjusted": 10683.526055056465
       },
       {
         "date": "2026-06-11",
-        "portfolio": 11080.60908126831,
+        "portfolio": 11290.56368057251,
         "benchmark": 13533.91569145904,
         "cashInflationAdjusted": 10684.390682058247
       },
       {
         "date": "2026-06-12",
-        "portfolio": 11084.228954315186,
+        "portfolio": 11299.099569244385,
         "benchmark": 13594.361532623796,
         "cashInflationAdjusted": 10685.25537903504
       },
       {
         "date": "2026-06-15",
-        "portfolio": 11022.998943328857,
+        "portfolio": 11200.312070770264,
         "benchmark": 13721.344323851661,
         "cashInflationAdjusted": 10687.849889872117
       },
       {
         "date": "2026-06-16",
-        "portfolio": 11016.858905792236,
+        "portfolio": 11219.654912872315,
         "benchmark": 13667.251416148245,
         "cashInflationAdjusted": 10688.714866805589
       },
       {
         "date": "2026-06-17",
-        "portfolio": 10964.738956451416,
+        "portfolio": 11186.779127044678,
         "benchmark": 13491.798022996922,
         "cashInflationAdjusted": 10689.579913742391
       },
       {
         "date": "2026-06-18",
-        "portfolio": 10982.538997650146,
+        "portfolio": 11143.928159637451,
         "benchmark": 13541.043939680376,
         "cashInflationAdjusted": 10690.445030688192
       },
       {
         "date": "2026-06-22",
-        "portfolio": 11039.148944854736,
+        "portfolio": 11170.090307159424,
         "benchmark": 13444.60295048575,
         "cashInflationAdjusted": 10693.90619867468
       },
       {
         "date": "2026-06-23",
-        "portfolio": 11005.378978729248,
+        "portfolio": 11198.870511932373,
         "benchmark": 13365.577069201468,
         "cashInflationAdjusted": 10694.771665750462
       },
       {
         "date": "2026-06-24",
-        "portfolio": 10985.218929290771,
+        "portfolio": 11195.573049468994,
         "benchmark": 13367.238627457902,
         "cashInflationAdjusted": 10695.637202869242
       },
       {
         "date": "2026-06-25",
-        "portfolio": 11047.378978729248,
+        "portfolio": 11235.255597991943,
         "benchmark": 13344.476073928117,
         "cashInflationAdjusted": 10696.502810036687
       },
       {
         "date": "2026-06-26",
-        "portfolio": 10960.28895187378,
+        "portfolio": 11217.040197296143,
         "benchmark": 13382.282139718012,
         "cashInflationAdjusted": 10697.368487258473
       },
       {
         "date": "2026-06-29",
-        "portfolio": 10994.409000396729,
+        "portfolio": 11237.261548919678,
         "benchmark": 13514.811495982578,
         "cashInflationAdjusted": 10699.965939306538
       },
       {
         "date": "2026-06-30",
-        "portfolio": 11019.748958587646,
+        "portfolio": 11222.641454620361,
         "benchmark": 13556.013594543105,
         "cashInflationAdjusted": 10700.831896802367
       },
       {
         "date": "2026-07-01",
-        "portfolio": 11065.098987579346,
+        "portfolio": 11240.941541595459,
         "benchmark": 13577.0715241489,
         "cashInflationAdjusted": 10701.697924380886
       },
       {
         "date": "2026-07-02",
-        "portfolio": 11077.819011688232,
+        "portfolio": 11316.3415965271,
         "benchmark": 13684.130390926537,
         "cashInflationAdjusted": 10702.564022047765
       },
       {
         "date": "2026-07-06",
-        "portfolio": 11099.348941802979,
+        "portfolio": 11321.431470794678,
         "benchmark": 13793.195428051418,
         "cashInflationAdjusted": 10706.029113712342
       },
       {
         "date": "2026-07-07",
-        "portfolio": 11087.378940582275,
+        "portfolio": 11317.94159500122,
         "benchmark": 13779.310667810858,
         "cashInflationAdjusted": 10706.89556190612
       },
       {
         "date": "2026-07-08",
-        "portfolio": 11063.108989715576,
+        "portfolio": 11264.861562652588,
         "benchmark": 13689.584463330968,
         "cashInflationAdjusted": 10707.762080222301
       },
       {
         "date": "2026-07-09",
-        "portfolio": 11133.82890701294,
+        "portfolio": 11314.131452484131,
         "benchmark": 13758.420043682445,
         "cashInflationAdjusted": 10708.628668666555
       },
       {
         "date": "2026-07-10",
-        "portfolio": 11184.378887176514,
+        "portfolio": 11374.901479644775,
         "benchmark": 13799.505853831619,
         "cashInflationAdjusted": 10709.495327244562
       },
       {
         "date": "2026-07-13",
-        "portfolio": 11139.438945770264,
+        "portfolio": 11351.961515350342,
         "benchmark": 13705.209678571184,
         "cashInflationAdjusted": 10712.09572383786
       },
       {
         "date": "2026-07-14",
-        "portfolio": 11104.678874969482,
+        "portfolio": 11290.131483001709,
         "benchmark": 13611.482596528804,
         "cashInflationAdjusted": 10712.962663007642
       },
       {
         "date": "2026-07-15",
-        "portfolio": 11010.788967132568,
+        "portfolio": 11224.001493377686,
         "benchmark": 13656.119025705248,
         "cashInflationAdjusted": 10713.829672339558
       },
       {
         "date": "2026-07-16",
-        "portfolio": 11004.909015655518,
+        "portfolio": 11261.081563873291,
         "benchmark": 13674.693620158729,
         "cashInflationAdjusted": 10714.69675183929
       },
       {
         "date": "2026-07-17",
-        "portfolio": 11018.728908538818,
+        "portfolio": 11260.981519622803,
         "benchmark": 13548.812995525224,
         "cashInflationAdjusted": 10715.563901512516
       },
       {
         "date": "2026-07-20",
-        "portfolio": 10962.45895767212,
+        "portfolio": 11216.3015574646,
         "benchmark": 13504.935754400562,
         "cashInflationAdjusted": 10718.16577162995
       },
       {
         "date": "2026-07-21",
-        "portfolio": 11024.51891708374,
+        "portfolio": 11262.961500091553,
         "benchmark": 13571.58326020129,
         "cashInflationAdjusted": 10719.033202053946
       },
       {
         "date": "2026-07-22",
-        "portfolio": 11041.848979949951,
+        "portfolio": 11286.0115184021,
         "benchmark": 13588.706782864372,
         "cashInflationAdjusted": 10719.900702679839
       },
       {
         "date": "2026-07-23",
-        "portfolio": 11086.448963165283,
+        "portfolio": 11412.47154800415,
         "benchmark": 13436.427056557546,
         "cashInflationAdjusted": 10720.768273513306
       },
       {
         "date": "2026-07-24",
-        "portfolio": 11126.928897857666,
+        "portfolio": 11473.751455230713,
         "benchmark": 13486.131406153863,
         "cashInflationAdjusted": 10721.63591456003
       },
       {
         "date": "2026-07-27",
-        "portfolio": 11143.39896774292,
+        "portfolio": 11528.341527862549,
         "benchmark": 13546.216681584501,
         "cashInflationAdjusted": 10724.239259036578
       },
       {
         "date": "2026-07-28",
-        "portfolio": 11116.569026947021,
+        "portfolio": 11540.041570587158,
         "benchmark": 13662.004998488428,
         "cashInflationAdjusted": 10725.107180993164
       },
       {
         "date": "2026-07-29",
-        "portfolio": 11033.75898361206,
+        "portfolio": 11458.691572113037,
         "benchmark": 13538.995001669718,
         "cashInflationAdjusted": 10725.975173191422
       },
       {
         "date": "2026-07-30",
-        "portfolio": 11041.208988189697,
+        "portfolio": 11448.561536712647,
         "benchmark": 13572.248152418104,
         "cashInflationAdjusted": 10726.84323563704
       },
       {
         "date": "2026-07-31",
-        "portfolio": 11024.908946990967,
+        "portfolio": 11470.811521453857,
         "benchmark": 13644.191701178039,
         "cashInflationAdjusted": 10727.711368335704
       },
       {
         "date": "2026-08-03",
-        "portfolio": 11034.808963775635,
+        "portfolio": 11489.971532745361,
         "benchmark": 13766.934779329438,
         "cashInflationAdjusted": 10730.316188006816
       },
       {
         "date": "2026-08-04",
-        "portfolio": 11154.038906097412,
+        "portfolio": 11599.301404876709,
         "benchmark": 13978.655326126944,
         "cashInflationAdjusted": 10731.184601774517
       },
       {
         "date": "2026-08-05",
-        "portfolio": 11168.298915863037,
+        "portfolio": 11640.891477508545,
         "benchmark": 13952.127643583119,
         "cashInflationAdjusted": 10732.053085823696
       },
       {
         "date": "2026-08-06",
-        "portfolio": 11124.478908538818,
+        "portfolio": 11589.711507720947,
         "benchmark": 13943.217714347791,
         "cashInflationAdjusted": 10732.92164016004
       },
       {
         "date": "2026-08-07",
-        "portfolio": 11161.938915252686,
+        "portfolio": 11626.831556243897,
         "benchmark": 14026.943029930739,
         "cashInflationAdjusted": 10733.790264789235
       },
       {
         "date": "2026-08-10",
-        "portfolio": 11180.60892868042,
+        "portfolio": 11653.25151626587,
         "benchmark": 14082.267468552054,
         "cashInflationAdjusted": 10736.396560490839
       },
       {
         "date": "2026-08-11",
-        "portfolio": 11140.698932647705,
+        "portfolio": 11588.451520843506,
         "benchmark": 14001.22379857892,
         "cashInflationAdjusted": 10737.265466348343
       },
       {
         "date": "2026-08-12",
-        "portfolio": 11158.078884124756,
+        "portfolio": 11634.561437530518,
         "benchmark": 14011.874196275821,
         "cashInflationAdjusted": 10738.134442527149
       },
       {
         "date": "2026-08-13",
-        "portfolio": 11021.52893447876,
+        "portfolio": 11511.461492462158,
         "benchmark": 14045.431730568629,
         "cashInflationAdjusted": 10739.00348903295
       },
       {
         "date": "2026-08-14",
-        "portfolio": 11021.268962860107,
+        "portfolio": 11496.011556549072,
         "benchmark": 14007.697596877259,
         "cashInflationAdjusted": 10739.872605871435
       },
       {
         "date": "2026-08-17",
-        "portfolio": 11008.078937530518,
+        "portfolio": 11478.061536712647,
         "benchmark": 13894.693624407242,
         "cashInflationAdjusted": 10742.480378439925
       },
       {
         "date": "2026-08-18",
-        "portfolio": 11010.04893875122,
+        "portfolio": 11521.681562347412,
         "benchmark": 13928.675600101113,
         "cashInflationAdjusted": 10743.349776666075
       },
       {
         "date": "2026-08-19",
-        "portfolio": 10970.259059906006,
+        "portfolio": 11499.92159072876,
         "benchmark": 14020.937484195765,
         "cashInflationAdjusted": 10744.219245253376
       },
       {
         "date": "2026-08-20",
-        "portfolio": 10897.098918914795,
+        "portfolio": 11403.54147140503,
         "benchmark": 13867.101348148415,
         "cashInflationAdjusted": 10745.088784207524
       },
       {
         "date": "2026-08-21",
-        "portfolio": 10913.408954620361,
+        "portfolio": 11410.991529388428,
         "benchmark": 13951.642825816445,
         "cashInflationAdjusted": 10745.958393534209
       },
       {
         "date": "2026-08-24",
-        "portfolio": 10911.079051971436,
+        "portfolio": 11415.491598052979,
         "benchmark": 13946.228534227046,
         "cashInflationAdjusted": 10748.567643806458
       },
       {
         "date": "2026-08-25",
-        "portfolio": 10941.298976898193,
+        "portfolio": 11448.381528778076,
         "benchmark": 13986.317045917747,
         "cashInflationAdjusted": 10749.437534680259
       },
       {
         "date": "2026-08-26",
-        "portfolio": 10973.128986358643,
+        "portfolio": 11469.801595611572,
         "benchmark": 13934.623542081987,
         "cashInflationAdjusted": 10750.30749595508
       },
       {
         "date": "2026-08-27",
-        "portfolio": 10961.40898513794,
+        "portfolio": 11448.61151687622,
         "benchmark": 13962.809107149778,
         "cashInflationAdjusted": 10751.177527636622
       },
       {
         "date": "2026-08-28",
-        "portfolio": 10921.26908493042,
+        "portfolio": 11415.181638641357,
         "benchmark": 13964.704468944889,
         "cashInflationAdjusted": 10752.047629730576
       },
       {
         "date": "2026-08-31",
-        "portfolio": 10897.078952789307,
+        "portfolio": 11364.691503448486,
         "benchmark": 13936.782136151172,
         "cashInflationAdjusted": 10754.658358543931
       },
       {
         "date": "2026-09-01",
-        "portfolio": 10863.848979949951,
+        "portfolio": 11333.841550750732,
         "benchmark": 13851.58364017713,
         "cashInflationAdjusted": 10755.528742344544
       },
       {
         "date": "2026-09-02",
-        "portfolio": 10856.048969268799,
+        "portfolio": 11308.891508026123,
         "benchmark": 13915.240732580472,
         "cashInflationAdjusted": 10756.399196586068
       },
       {
         "date": "2026-09-03",
-        "portfolio": 10856.548992156982,
+        "portfolio": 11326.401548309326,
         "benchmark": 14006.329265514129,
         "cashInflationAdjusted": 10757.269721274208
       },
       {
         "date": "2026-09-04",
-        "portfolio": 10842.858951568604,
+        "portfolio": 11301.121488494873,
         "benchmark": 13891.488859675123,
         "cashInflationAdjusted": 10758.140316414663
       },
       {
         "date": "2026-09-08",
-        "portfolio": 10803.178974151611,
+        "portfolio": 11217.241537017822,
         "benchmark": 13817.726224656064,
         "cashInflationAdjusted": 10761.623401613684
       },
       {
         "date": "2026-09-09",
-        "portfolio": 10782.928951263428,
+        "portfolio": 11184.451536102295,
         "benchmark": 13782.511950029182,
         "cashInflationAdjusted": 10762.494349101255
       },
       {
         "date": "2026-09-10",
-        "portfolio": 10750.339000701904,
+        "portfolio": 11156.011548919678,
         "benchmark": 13706.992876482971,
         "cashInflationAdjusted": 10763.36536707536
       },
       {
         "date": "2026-09-11",
-        "portfolio": 10820.218883514404,
+        "portfolio": 11208.301427764893,
         "benchmark": 13825.045019485131,
         "cashInflationAdjusted": 10764.2364555417
       },
       {
         "date": "2026-09-14",
-        "portfolio": 10792.508945465088,
+        "portfolio": 11193.431486053467,
         "benchmark": 13829.166402115392,
         "cashInflationAdjusted": 10766.850143951204
       },
       {
         "date": "2026-09-15",
-        "portfolio": 10785.36894607544,
+        "portfolio": 11189.451536102295,
         "benchmark": 13791.717265663388,
         "cashInflationAdjusted": 10767.721514443549
       }
@@ -4733,112 +4755,112 @@
       },
       {
         "month": "2024-12",
-        "portfolio": -3.96268810739743,
+        "portfolio": -4.091740935992787,
         "benchmark": -2.6214881177109772
       },
       {
         "month": "2025-01",
-        "portfolio": 5.175517558733166,
+        "portfolio": 4.7722539055390625,
         "benchmark": 4.18449430558069
       },
       {
         "month": "2025-02",
-        "portfolio": -2.4142956269947873,
+        "portfolio": -2.7015650855558087,
         "benchmark": -0.7002680044130358
       },
       {
         "month": "2025-03",
-        "portfolio": -4.610306382472756,
+        "portfolio": -4.326428320978848,
         "benchmark": -3.8235580733341212
       },
       {
         "month": "2025-04",
-        "portfolio": -3.4975845902347382,
+        "portfolio": -3.5218952523433003,
         "benchmark": -1.143335336345456
       },
       {
         "month": "2025-05",
-        "portfolio": 1.5783460157758722,
+        "portfolio": 2.8380291596714233,
         "benchmark": 5.090860215312769
       },
       {
         "month": "2025-06",
-        "portfolio": 2.47296387292626,
+        "portfolio": 3.397046297698229,
         "benchmark": 3.5523599431165134
       },
       {
         "month": "2025-07",
-        "portfolio": -0.1140597102173821,
+        "portfolio": 0.6851583047967384,
         "benchmark": -0.10527586311191157
       },
       {
         "month": "2025-08",
-        "portfolio": 0.4561437615595269,
+        "portfolio": 0.5116869592467617,
         "benchmark": 3.245495551470876
       },
       {
         "month": "2025-09",
-        "portfolio": 2.50839047177766,
+        "portfolio": 3.5102175447358697,
         "benchmark": 3.6904856591247497
       },
       {
         "month": "2025-10",
-        "portfolio": 1.7678529880906175,
+        "portfolio": 1.491252404961769,
         "benchmark": 1.8454621660230361
       },
       {
         "month": "2025-11",
-        "portfolio": 0.7941843045200576,
+        "portfolio": -0.16310667059297956,
         "benchmark": 1.2159467099443513
       },
       {
         "month": "2025-12",
-        "portfolio": -0.9153537161770368,
+        "portfolio": -1.651239875176989,
         "benchmark": 0.29339992156277295
       },
       {
         "month": "2026-01",
-        "portfolio": 2.771692344299625,
+        "portfolio": 4.408317052330514,
         "benchmark": 1.4056831050615792
       },
       {
         "month": "2026-02",
-        "portfolio": -2.4223846651672902,
+        "portfolio": -1.8699179073728533,
         "benchmark": -1.4142201340625224
       },
       {
         "month": "2026-03",
-        "portfolio": -1.347707359115825,
+        "portfolio": -1.2587751515006609,
         "benchmark": -4.619530154609441
       },
       {
         "month": "2026-04",
-        "portfolio": 0.5350300106194479,
+        "portfolio": -0.27940877111369605,
         "benchmark": 7.363753880993213
       },
       {
         "month": "2026-05",
-        "portfolio": 1.651265822400315,
+        "portfolio": 1.7565383983651186,
         "benchmark": 4.595439431007108
       },
       {
         "month": "2026-06",
-        "portfolio": 0.4984903622550195,
+        "portfolio": 0.621056493209794,
         "benchmark": -2.5330721126075413
       },
       {
         "month": "2026-07",
-        "portfolio": -0.36321446950897157,
+        "portfolio": 2.044935284182363,
         "benchmark": 0.4943641705779893
       },
       {
         "month": "2026-08",
-        "portfolio": -1.2481413265826296,
+        "portfolio": -1.0903423819618565,
         "benchmark": 1.233734012285392
       },
       {
         "month": "2026-09",
-        "portfolio": -0.7223962153685357,
+        "portfolio": -1.273972412635973,
         "benchmark": -0.4321987728543676
       }
     ],
@@ -4876,7 +4898,7 @@
       {
         "month": "2025-03",
         "rebalances": 1,
-        "stops": 1
+        "stops": 2
       },
       {
         "month": "2025-04",
@@ -4896,7 +4918,7 @@
       {
         "month": "2025-12",
         "rebalances": 1,
-        "stops": 0
+        "stops": 1
       },
       {
         "month": "2026-02",
@@ -4906,7 +4928,7 @@
       {
         "month": "2026-03",
         "rebalances": 1,
-        "stops": 0
+        "stops": 1
       },
       {
         "month": "2026-06",
@@ -4971,7 +4993,7 @@
         "shares": 2,
         "price": 294.3299865722656,
         "cost": 588.6599731445312,
-        "score": 81.3375,
+        "score": 81.17083333333333,
         "date": "2024-03-15"
       },
       {
@@ -5055,7 +5077,7 @@
         "shares": 1,
         "price": 448.3699951171875,
         "cost": 448.3699951171875,
-        "score": 91.64013157894738,
+        "score": 91.24539473684212,
         "date": "2024-06-17"
       },
       {
@@ -5064,7 +5086,7 @@
         "shares": 4,
         "price": 141.30999755859375,
         "cost": 565.239990234375,
-        "score": 90.23026315789474,
+        "score": 90.03289473684211,
         "date": "2024-06-17"
       },
       {
@@ -5073,7 +5095,7 @@
         "shares": 1,
         "price": 506.6300048828125,
         "cost": 506.6300048828125,
-        "score": 89.8516447368421,
+        "score": 89.45690789473683,
         "date": "2024-06-17"
       },
       {
@@ -5215,7 +5237,16 @@
         "shares": 2,
         "price": 251.0399932861328,
         "cost": 502.0799865722656,
-        "score": 88.36182432432432,
+        "score": 88.15912162162162,
+        "date": "2024-12-16"
+      },
+      {
+        "type": "BUY",
+        "ticker": "AVGO",
+        "shares": 1,
+        "price": 250,
+        "cost": 250,
+        "score": 83.4866554054054,
         "date": "2024-12-16"
       },
       {
@@ -5228,21 +5259,22 @@
         "date": "2024-12-16"
       },
       {
-        "type": "BUY",
-        "ticker": "MA",
-        "shares": 1,
-        "price": 530.3099975585938,
-        "cost": 530.3099975585938,
-        "score": 79.2795608108108,
-        "date": "2024-12-16"
-      },
-      {
         "date": "2025-01-17",
         "type": "REENTRY",
         "ticker": "TMO",
         "shares": 1,
         "price": 559.6500244140625,
         "cost": 559.6500244140625
+      },
+      {
+        "date": "2025-03-06",
+        "type": "STOP",
+        "ticker": "AVGO",
+        "shares": 1,
+        "price": 180,
+        "proceeds": 180,
+        "holdingReturn": -0.28,
+        "holdingDays": 80
       },
       {
         "date": "2025-03-11",
@@ -5336,16 +5368,6 @@
       },
       {
         "type": "SELL",
-        "ticker": "MA",
-        "shares": 1,
-        "price": 531.989990234375,
-        "proceeds": 531.989990234375,
-        "holdingReturn": 0.0031679445673577526,
-        "holdingDays": 91,
-        "date": "2025-03-17"
-      },
-      {
-        "type": "SELL",
         "ticker": "TMO",
         "shares": 1,
         "price": 519.5700073242188,
@@ -5360,7 +5382,7 @@
         "shares": 1,
         "price": 523.010009765625,
         "cost": 523.010009765625,
-        "score": 85.20474137931035,
+        "score": 85.46336206896552,
         "date": "2025-03-17"
       },
       {
@@ -5369,7 +5391,7 @@
         "shares": 5,
         "price": 132.0500030517578,
         "cost": 660.2500152587891,
-        "score": 84.87068965517241,
+        "score": 84.61206896551724,
         "date": "2025-03-17"
       },
       {
@@ -5387,7 +5409,7 @@
         "shares": 3,
         "price": 214.47000122070312,
         "cost": 643.4100036621094,
-        "score": 80.0334051724138,
+        "score": 79.77478448275862,
         "date": "2025-03-17"
       },
       {
@@ -5417,6 +5439,14 @@
         "proceeds": 525.1500091552734,
         "holdingReturn": -0.1838019207561791,
         "holdingDays": 25
+      },
+      {
+        "date": "2025-05-05",
+        "type": "REENTRY",
+        "ticker": "AVGO",
+        "shares": 3,
+        "price": 200.72000122070312,
+        "cost": 602.1600036621094
       },
       {
         "date": "2025-05-12",
@@ -5452,7 +5482,7 @@
         "shares": 2,
         "price": 211.10000610351562,
         "cost": 422.20001220703125,
-        "score": 86.16281695324386,
+        "score": 86.01281695324386,
         "date": "2025-06-16"
       },
       {
@@ -5467,28 +5497,37 @@
       {
         "type": "BUY",
         "ticker": "KO",
-        "shares": 7,
+        "shares": 4,
         "price": 70.5199966430664,
-        "cost": 493.63997650146484,
-        "score": 76.3375,
+        "cost": 282.0799865722656,
+        "score": 76.0375,
         "date": "2025-06-16"
       },
       {
         "type": "BUY",
         "ticker": "XOM",
-        "shares": 4,
+        "shares": 2,
         "price": 112.4800033569336,
-        "cost": 449.9200134277344,
+        "cost": 224.9600067138672,
         "score": 75.25447582448629,
         "date": "2025-06-16"
       },
       {
         "type": "BUY",
         "ticker": "ABBV",
-        "shares": 2,
+        "shares": 1,
         "price": 190.86000061035156,
-        "cost": 381.7200012207031,
-        "score": 73.45780186198577,
+        "cost": 190.86000061035156,
+        "score": 73.15780186198577,
+        "date": "2025-06-16"
+      },
+      {
+        "type": "BUY",
+        "ticker": "ABT",
+        "shares": 1,
+        "price": 134.00999450683594,
+        "cost": 134.00999450683594,
+        "score": 73.0375,
         "date": "2025-06-16"
       },
       {
@@ -5504,39 +5543,59 @@
       {
         "type": "SELL",
         "ticker": "KO",
-        "shares": 7,
+        "shares": 4,
         "price": 66.20999908447266,
-        "proceeds": 463.4699935913086,
+        "proceeds": 264.8399963378906,
         "holdingReturn": -0.06111738178900655,
         "holdingDays": 91,
         "date": "2025-09-15"
       },
       {
         "type": "BUY",
-        "ticker": "GOOGL",
+        "ticker": "ORCL",
         "shares": 2,
-        "price": 251.61000061035156,
-        "cost": 503.2200012207031,
-        "score": 88.33909883720929,
+        "price": 302.1400146484375,
+        "cost": 604.280029296875,
+        "score": 90.44186046511628,
         "date": "2025-09-15"
       },
       {
         "type": "BUY",
+        "ticker": "RTX",
+        "shares": 2,
+        "price": 158.3699951171875,
+        "cost": 316.739990234375,
+        "score": 83.76453488372093,
+        "date": "2025-09-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "XOM",
+        "shares": 9,
+        "price": 112.3499984741211,
+        "cost": 1011.1499862670898,
+        "score": 81.76424418604651,
+        "date": "2025-09-15"
+      },
+      {
+        "date": "2025-12-15",
+        "type": "STOP",
+        "ticker": "ORCL",
+        "shares": 4,
+        "price": 184.76640747070311,
+        "proceeds": 739.0656298828125,
+        "holdingReturn": -0.28,
+        "holdingDays": 182
+      },
+      {
+        "type": "SELL",
         "ticker": "AVGO",
-        "shares": 1,
-        "price": 364.0899963378906,
-        "cost": 364.0899963378906,
-        "score": 85.58415697674418,
-        "date": "2025-09-15"
-      },
-      {
-        "type": "BUY",
-        "ticker": "BAC",
-        "shares": 10,
-        "price": 50.59000015258789,
-        "cost": 505.9000015258789,
-        "score": 81.6998546511628,
-        "date": "2025-09-15"
+        "shares": 3,
+        "price": 339.80999755859375,
+        "proceeds": 1019.4299926757812,
+        "holdingReturn": 0.692955338242317,
+        "holdingDays": 224,
+        "date": "2025-12-15"
       },
       {
         "type": "SELL",
@@ -5550,21 +5609,11 @@
       },
       {
         "type": "SELL",
-        "ticker": "AVGO",
+        "ticker": "ABT",
         "shares": 1,
-        "price": 339.80999755859375,
-        "proceeds": 339.80999755859375,
-        "holdingReturn": -0.06668680552476379,
-        "holdingDays": 91,
-        "date": "2025-12-15"
-      },
-      {
-        "type": "SELL",
-        "ticker": "ORCL",
-        "shares": 2,
-        "price": 184.9199981689453,
-        "proceeds": 369.8399963378906,
-        "holdingReturn": -0.12401708753022303,
+        "price": 128.47000122070312,
+        "proceeds": 128.47000122070312,
+        "holdingReturn": -0.04134015008746392,
         "holdingDays": 182,
         "date": "2025-12-15"
       },
@@ -5580,10 +5629,19 @@
       },
       {
         "type": "BUY",
+        "ticker": "GOOGL",
+        "shares": 3,
+        "price": 308.2200012207031,
+        "cost": 924.6600036621094,
+        "score": 88.77329545454545,
+        "date": "2025-12-15"
+      },
+      {
+        "type": "BUY",
         "ticker": "WMT",
-        "shares": 6,
+        "shares": 7,
         "price": 116.79000091552734,
-        "cost": 700.7400054931641,
+        "cost": 817.5300064086914,
         "score": 85.19261363636365,
         "date": "2025-12-15"
       },
@@ -5593,7 +5651,7 @@
         "shares": 1,
         "price": 475.30999755859375,
         "cost": 475.30999755859375,
-        "score": 84.74431818181819,
+        "score": 84.57386363636364,
         "date": "2025-12-15"
       },
       {
@@ -5607,20 +5665,20 @@
       },
       {
         "type": "BUY",
-        "ticker": "JNJ",
-        "shares": 2,
-        "price": 214.1699981689453,
-        "cost": 428.3399963378906,
-        "score": 80.48238636363637,
+        "ticker": "BAC",
+        "shares": 11,
+        "price": 55.33000183105469,
+        "cost": 608.6300201416016,
+        "score": 80.9971590909091,
         "date": "2025-12-15"
       },
       {
         "type": "BUY",
-        "ticker": "AAPL",
-        "shares": 1,
-        "price": 274.1099853515625,
-        "cost": 274.1099853515625,
-        "score": 80.18125,
+        "ticker": "JNJ",
+        "shares": 2,
+        "price": 214.1699981689453,
+        "cost": 428.3399963378906,
+        "score": 80.65284090909091,
         "date": "2025-12-15"
       },
       {
@@ -5630,6 +5688,15 @@
         "price": 151.22000122070312,
         "cost": 453.6600036621094,
         "score": 80.07102272727273,
+        "date": "2025-12-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "AAPL",
+        "shares": 2,
+        "price": 274.1099853515625,
+        "cost": 548.219970703125,
+        "score": 80.01079545454546,
         "date": "2025-12-15"
       },
       {
@@ -5661,6 +5728,16 @@
         "holdingDays": 51
       },
       {
+        "date": "2026-03-13",
+        "type": "STOP",
+        "ticker": "BAC",
+        "shares": 11,
+        "price": 46.720001220703125,
+        "proceeds": 513.9200134277344,
+        "holdingReturn": -0.15561178972380021,
+        "holdingDays": 88
+      },
+      {
         "type": "SELL",
         "ticker": "IBM",
         "shares": 3,
@@ -5673,9 +5750,9 @@
       {
         "type": "SELL",
         "ticker": "ABBV",
-        "shares": 2,
+        "shares": 1,
         "price": 221.4499969482422,
-        "proceeds": 442.8999938964844,
+        "proceeds": 221.4499969482422,
         "holdingReturn": 0.16027452708826792,
         "holdingDays": 273,
         "date": "2026-03-16"
@@ -5683,21 +5760,11 @@
       {
         "type": "SELL",
         "ticker": "GOOGL",
-        "shares": 2,
+        "shares": 3,
         "price": 305.55999755859375,
-        "proceeds": 611.1199951171875,
-        "holdingReturn": 0.2144191280846196,
-        "holdingDays": 182,
-        "date": "2026-03-16"
-      },
-      {
-        "type": "SELL",
-        "ticker": "BAC",
-        "shares": 10,
-        "price": 47.060001373291016,
-        "proceeds": 470.60001373291016,
-        "holdingReturn": -0.06977661135896045,
-        "holdingDays": 182,
+        "proceeds": 916.6799926757812,
+        "holdingReturn": -0.00863021105565651,
+        "holdingDays": 91,
         "date": "2026-03-16"
       },
       {
@@ -5723,9 +5790,9 @@
       {
         "type": "SELL",
         "ticker": "AAPL",
-        "shares": 1,
+        "shares": 2,
         "price": 252.82000732421875,
-        "proceeds": 252.82000732421875,
+        "proceeds": 505.6400146484375,
         "holdingReturn": -0.07766947271197755,
         "holdingDays": 91,
         "date": "2026-03-16"
@@ -5743,28 +5810,55 @@
       {
         "type": "BUY",
         "ticker": "CVX",
-        "shares": 3,
+        "shares": 2,
         "price": 196.83999633789062,
-        "cost": 590.5199890136719,
+        "cost": 393.67999267578125,
         "score": 84.11818181818182,
+        "date": "2026-03-16"
+      },
+      {
+        "type": "BUY",
+        "ticker": "KO",
+        "shares": 7,
+        "price": 77.81999969482422,
+        "cost": 544.7399978637695,
+        "score": 75.81988636363636,
+        "date": "2026-03-16"
+      },
+      {
+        "type": "BUY",
+        "ticker": "AMGN",
+        "shares": 1,
+        "price": 366.25,
+        "cost": 366.25,
+        "score": 74.76306818181818,
+        "date": "2026-03-16"
+      },
+      {
+        "type": "BUY",
+        "ticker": "HON",
+        "shares": 2,
+        "price": 245.94651794433594,
+        "cost": 491.8930358886719,
+        "score": 74.61988636363635,
         "date": "2026-03-16"
       },
       {
         "type": "SELL",
         "ticker": "XOM",
-        "shares": 4,
+        "shares": 11,
         "price": 140.9199981689453,
-        "proceeds": 563.6799926757812,
-        "holdingReturn": 0.2528448965436361,
+        "proceeds": 1550.1199798583984,
+        "holdingReturn": 0.25403078096649523,
         "holdingDays": 364,
         "date": "2026-06-15"
       },
       {
         "type": "SELL",
         "ticker": "WMT",
-        "shares": 6,
+        "shares": 7,
         "price": 120.81999969482422,
-        "proceeds": 724.9199981689453,
+        "proceeds": 845.7399978637695,
         "holdingReturn": 0.034506368248183504,
         "holdingDays": 182,
         "date": "2026-06-15"
@@ -5772,9 +5866,9 @@
       {
         "type": "SELL",
         "ticker": "CVX",
-        "shares": 3,
+        "shares": 2,
         "price": 180.39999389648438,
-        "proceeds": 541.1999816894531,
+        "proceeds": 360.79998779296875,
         "holdingReturn": -0.08351962379223861,
         "holdingDays": 91,
         "date": "2026-06-15"
@@ -5795,63 +5889,26 @@
         "shares": 7,
         "price": 108.83000183105469,
         "cost": 761.8100128173828,
-        "score": 83.55145348837209,
+        "score": 83.37703488372092,
         "date": "2026-06-15"
       },
       {
-        "type": "BUY",
-        "ticker": "TXN",
+        "type": "SELL",
+        "ticker": "HON",
         "shares": 2,
-        "price": 313.3399963378906,
-        "cost": 626.6799926757812,
-        "score": 82.91090116279071,
-        "date": "2026-06-15"
-      },
-      {
-        "type": "BUY",
-        "ticker": "UNH",
-        "shares": 1,
-        "price": 411.0400085449219,
-        "cost": 411.0400085449219,
-        "score": 79.28081395348838,
-        "date": "2026-06-15"
-      },
-      {
-        "type": "BUY",
-        "ticker": "LIN",
-        "shares": 1,
-        "price": 521.47998046875,
-        "cost": 521.47998046875,
-        "score": 78.9218023255814,
-        "date": "2026-06-15"
-      },
-      {
-        "type": "SELL",
-        "ticker": "UNH",
-        "shares": 1,
-        "price": 375.92999267578125,
-        "proceeds": 375.92999267578125,
-        "holdingReturn": -0.08541751444933494,
-        "holdingDays": 92,
-        "date": "2026-09-15"
-      },
-      {
-        "type": "SELL",
-        "ticker": "LIN",
-        "shares": 1,
-        "price": 462.9599914550781,
-        "proceeds": 462.9599914550781,
-        "holdingReturn": -0.11221905193957626,
-        "holdingDays": 92,
+        "price": 203.44000244140625,
+        "proceeds": 406.8800048828125,
+        "holdingReturn": -0.17282828745943055,
+        "holdingDays": 183,
         "date": "2026-09-15"
       },
       {
         "type": "SELL",
         "ticker": "RTX",
-        "shares": 5,
+        "shares": 7,
         "price": 195.5,
-        "proceeds": 977.5,
-        "holdingReturn": 0.48049977646250086,
+        "proceeds": 1368.5,
+        "holdingReturn": 0.4007308082022907,
         "holdingDays": 547,
         "date": "2026-09-15"
       },
@@ -5866,66 +5923,58 @@
         "date": "2026-09-15"
       },
       {
+        "type": "SELL",
+        "ticker": "AMGN",
+        "shares": 1,
+        "price": 375.6499938964844,
+        "proceeds": 375.6499938964844,
+        "holdingReturn": 0.02566551234534983,
+        "holdingDays": 183,
+        "date": "2026-09-15"
+      },
+      {
         "type": "BUY",
         "ticker": "CRM",
-        "shares": 2,
+        "shares": 5,
         "price": 255.64999389648438,
-        "cost": 511.29998779296875,
-        "score": 90.95416666666667,
+        "cost": 1278.2499694824219,
+        "score": 90.62083333333332,
         "date": "2026-09-15"
       },
       {
         "type": "BUY",
         "ticker": "AAPL",
-        "shares": 1,
+        "shares": 3,
         "price": 331.3399963378906,
-        "cost": 331.3399963378906,
-        "score": 88.51458333333333,
+        "cost": 994.0199890136719,
+        "score": 88.18125,
         "date": "2026-09-15"
       },
       {
         "type": "BUY",
         "ticker": "CVX",
-        "shares": 2,
+        "shares": 5,
         "price": 217.77000427246094,
-        "cost": 435.5400085449219,
+        "cost": 1088.8500213623047,
         "score": 83.96666666666667,
         "date": "2026-09-15"
       },
       {
         "type": "BUY",
         "ticker": "PM",
-        "shares": 2,
+        "shares": 6,
         "price": 194.11000061035156,
-        "cost": 388.2200012207031,
+        "cost": 1164.6600036621094,
         "score": 81.86458333333333,
         "date": "2026-09-15"
       },
       {
         "type": "BUY",
-        "ticker": "V",
-        "shares": 1,
-        "price": 375.6199951171875,
-        "cost": 375.6199951171875,
-        "score": 80.75416666666668,
-        "date": "2026-09-15"
-      },
-      {
-        "type": "BUY",
         "ticker": "KO",
-        "shares": 5,
+        "shares": 7,
         "price": 88.70999908447266,
-        "cost": 443.5499954223633,
-        "score": 79.45625,
-        "date": "2026-09-15"
-      },
-      {
-        "type": "BUY",
-        "ticker": "XOM",
-        "shares": 2,
-        "price": 169.32000732421875,
-        "cost": 338.6400146484375,
-        "score": 77.2875,
+        "cost": 620.9699935913086,
+        "score": 79.12291666666667,
         "date": "2026-09-15"
       }
     ],
@@ -5964,7 +6013,7 @@
         "tradesExecuted": 11,
         "regime": "strong_bull",
         "exposure": 1,
-        "avgTopScore": 81.41,
+        "avgTopScore": 81.37,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -5986,7 +6035,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 213,
-          "avgTopScore": 81.41,
+          "avgTopScore": 81.37,
           "stateBins": {
             "regimeBucket": 0,
             "alphaBin": 3,
@@ -6034,7 +6083,7 @@
         "tradesExecuted": 5,
         "regime": "pullback",
         "exposure": 0.8,
-        "avgTopScore": 85.21,
+        "avgTopScore": 85.18,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6056,7 +6105,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 850,
-          "avgTopScore": 85.21,
+          "avgTopScore": 85.18,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 1,
@@ -6161,8 +6210,8 @@
           "IBM",
           "AMZN",
           "AAPL",
-          "GOOGL",
-          "MA"
+          "AVGO",
+          "GOOGL"
         ],
         "topPicks": [
           "IBM",
@@ -6171,8 +6220,8 @@
           "AMZN",
           "WMT",
           "TSLA",
+          "AVGO",
           "COST",
-          "MSFT",
           "GOOGL",
           "MA",
           "MCD"
@@ -6180,7 +6229,7 @@
         "tradesExecuted": 7,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 82.97,
+        "avgTopScore": 83.01,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6202,7 +6251,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 930,
-          "avgTopScore": 82.97,
+          "avgTopScore": 83.01,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 2,
@@ -6219,7 +6268,7 @@
       },
       {
         "date": "2025-03-17",
-        "portfolioValue": 10373.2389793396,
+        "portfolioValue": 10301.558986663818,
         "holdings": [
           "IBM",
           "BRK-B",
@@ -6238,10 +6287,10 @@
           "AMGN",
           "PM"
         ],
-        "tradesExecuted": 16,
+        "tradesExecuted": 15,
         "regime": "bear",
         "exposure": 0.5,
-        "avgTopScore": 73.33,
+        "avgTopScore": 73.38,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6263,7 +6312,7 @@
           "sizingMethod": "equal",
           "rebalanceWait": "standard",
           "stateIdx": 1704,
-          "avgTopScore": 73.33,
+          "avgTopScore": 73.38,
           "stateBins": {
             "regimeBucket": 4,
             "alphaBin": 2,
@@ -6274,42 +6323,256 @@
           "actionIdx": 9,
           "explored": false,
           "fallback": false,
-          "reward": -0.1901179577793122,
+          "reward": -0.2916749046591014,
           "bearCapApplied": true
         },
         "adjustedTopN": 7
       },
       {
         "date": "2025-06-16",
-        "portfolioValue": 10372.168956756592,
+        "portfolioValue": 10454.628978729248,
         "holdings": [
           "IBM",
           "BRK-B",
           "RTX",
           "CSCO",
+          "AVGO",
           "MSFT",
           "ORCL",
-          "PM",
-          "KO",
-          "XOM",
-          "ABBV"
-        ],
-        "topPicks": [
-          "RTX",
-          "META",
-          "ORCL",
-          "INTU",
-          "IBM",
           "PM",
           "KO",
           "XOM",
           "ABBV",
           "ABT"
         ],
-        "tradesExecuted": 7,
+        "topPicks": [
+          "RTX",
+          "ORCL",
+          "META",
+          "AVGO",
+          "INTU",
+          "IBM",
+          "PM",
+          "KO",
+          "XOM",
+          "ABBV",
+          "ABT",
+          "LIN",
+          "V"
+        ],
+        "tradesExecuted": 8,
         "regime": "normal",
         "exposure": 0.5,
-        "avgTopScore": 79.42,
+        "avgTopScore": 79.36,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 13,
+        "effectiveTargetN": 13,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.5,
+          "positionCount": 15,
+          "sizingMethod": "score",
+          "rebalanceWait": "standard",
+          "stateIdx": 453,
+          "avgTopScore": 79.36,
+          "stateBins": {
+            "regimeBucket": 1,
+            "alphaBin": 1,
+            "breadthBin": 0,
+            "volBin": 1,
+            "signalBin": 1
+          },
+          "actionIdx": 11,
+          "explored": false,
+          "fallback": false,
+          "reward": -0.7262610374760448
+        },
+        "adjustedTopN": 13
+      },
+      {
+        "date": "2025-09-15",
+        "portfolioValue": 10974.378841400146,
+        "holdings": [
+          "IBM",
+          "BRK-B",
+          "RTX",
+          "CSCO",
+          "AVGO",
+          "MSFT",
+          "ORCL",
+          "XOM",
+          "ABBV",
+          "ABT"
+        ],
+        "topPicks": [
+          "ORCL",
+          "GOOGL",
+          "AVGO",
+          "RTX",
+          "XOM",
+          "BAC",
+          "GOOG"
+        ],
+        "tradesExecuted": 5,
+        "regime": "pullback",
+        "exposure": 0.8,
+        "avgTopScore": 81.35,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 7,
+        "effectiveTargetN": 7,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.8,
+          "positionCount": 7,
+          "sizingMethod": "equal",
+          "rebalanceWait": "standard",
+          "stateIdx": 913,
+          "avgTopScore": 81.35,
+          "stateBins": {
+            "regimeBucket": 2,
+            "alphaBin": 2,
+            "breadthBin": 1,
+            "volBin": 0,
+            "signalBin": 1
+          },
+          "actionIdx": 24,
+          "explored": false,
+          "fallback": false,
+          "reward": -0.47398617212058936
+        },
+        "adjustedTopN": 7
+      },
+      {
+        "date": "2025-12-15",
+        "portfolioValue": 10931.034589691162,
+        "holdings": [
+          "IBM",
+          "RTX",
+          "CSCO",
+          "XOM",
+          "ABBV",
+          "GOOGL",
+          "WMT",
+          "TSLA",
+          "GOOG",
+          "BAC",
+          "JNJ",
+          "PEP",
+          "AAPL",
+          "JPM",
+          "QCOM"
+        ],
+        "topPicks": [
+          "GOOGL",
+          "WMT",
+          "LLY",
+          "TSLA",
+          "GOOG",
+          "BAC",
+          "JNJ",
+          "RTX",
+          "PEP",
+          "AAPL",
+          "JPM",
+          "QCOM",
+          "DHR",
+          "NVDA",
+          "MRK"
+        ],
+        "tradesExecuted": 14,
+        "regime": "strong_bull",
+        "exposure": 0.85,
+        "avgTopScore": 81.18,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 15,
+        "effectiveTargetN": 15,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.85,
+          "positionCount": 15,
+          "sizingMethod": "score",
+          "rebalanceWait": "standard",
+          "stateIdx": 69,
+          "avgTopScore": 81.18,
+          "stateBins": {
+            "regimeBucket": 0,
+            "alphaBin": 1,
+            "breadthBin": 0,
+            "volBin": 1,
+            "signalBin": 1
+          },
+          "actionIdx": 47,
+          "explored": false,
+          "fallback": false,
+          "reward": -0.8320760606498281,
+          "bullFloorApplied": true
+        },
+        "adjustedTopN": 15
+      },
+      {
+        "date": "2026-03-16",
+        "portfolioValue": 11168.944555206299,
+        "holdings": [
+          "RTX",
+          "CSCO",
+          "XOM",
+          "WMT",
+          "JNJ",
+          "PEP",
+          "CVX",
+          "KO",
+          "AMGN",
+          "HON"
+        ],
+        "topPicks": [
+          "CVX",
+          "CSCO",
+          "XOM",
+          "RTX",
+          "KO",
+          "AMGN",
+          "HON",
+          "TXN",
+          "WMT",
+          "NEE"
+        ],
+        "tradesExecuted": 11,
+        "regime": "caution",
+        "exposure": 0.5,
+        "avgTopScore": 73.44,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6330,241 +6593,33 @@
           "positionCount": 10,
           "sizingMethod": "score",
           "rebalanceWait": "standard",
-          "stateIdx": 389,
-          "avgTopScore": 79.42,
-          "stateBins": {
-            "regimeBucket": 1,
-            "alphaBin": 0,
-            "breadthBin": 0,
-            "volBin": 1,
-            "signalBin": 1
-          },
-          "actionIdx": 5,
-          "explored": false,
-          "fallback": false,
-          "reward": -1.060860763649465
-        },
-        "adjustedTopN": 10
-      },
-      {
-        "date": "2025-09-15",
-        "portfolioValue": 10572.18883895874,
-        "holdings": [
-          "IBM",
-          "BRK-B",
-          "RTX",
-          "CSCO",
-          "MSFT",
-          "ORCL",
-          "XOM",
-          "ABBV",
-          "GOOGL",
-          "AVGO",
-          "BAC"
-        ],
-        "topPicks": [
-          "ORCL",
-          "GOOGL",
-          "AVGO",
-          "RTX",
-          "XOM",
-          "BAC",
-          "GOOG",
-          "JPM",
-          "AMZN",
-          "LOW",
-          "AMD"
-        ],
-        "tradesExecuted": 5,
-        "regime": "pullback",
-        "exposure": 0.5,
-        "avgTopScore": 81.35,
-        "pillarWeights": {
-          "momentum": 0.375,
-          "value": 0.375,
-          "fundamental": 0.0625,
-          "earningsMomentum": 0.1875,
-          "dcf": 0,
-          "valuation": 0
-        },
-        "adaptiveMeta": {
-          "icRollingStep": false,
-          "note": "adaptiveMode_fixed_static_weights"
-        },
-        "requestedTopN": 11,
-        "effectiveTargetN": 11,
-        "compositeScoreFloor": 55,
-        "rlAgent": {
-          "exposure": 0.5,
-          "positionCount": 15,
-          "sizingMethod": "score",
-          "rebalanceWait": "standard",
-          "stateIdx": 849,
-          "avgTopScore": 81.35,
-          "stateBins": {
-            "regimeBucket": 2,
-            "alphaBin": 1,
-            "breadthBin": 1,
-            "volBin": 0,
-            "signalBin": 1
-          },
-          "actionIdx": 11,
-          "explored": false,
-          "fallback": false,
-          "reward": -1.6922703792732487
-        },
-        "adjustedTopN": 11
-      },
-      {
-        "date": "2025-12-15",
-        "portfolioValue": 10900.428958892822,
-        "holdings": [
-          "IBM",
-          "RTX",
-          "CSCO",
-          "XOM",
-          "ABBV",
-          "GOOGL",
-          "BAC",
-          "WMT",
-          "TSLA",
-          "GOOG",
-          "JNJ",
-          "AAPL",
-          "PEP",
-          "JPM",
-          "QCOM"
-        ],
-        "topPicks": [
-          "GOOGL",
-          "WMT",
-          "TSLA",
-          "LLY",
-          "GOOG",
-          "BAC",
-          "RTX",
-          "JNJ",
-          "AAPL",
-          "PEP",
-          "JPM",
-          "QCOM",
-          "DHR",
-          "NVDA",
-          "MRK"
-        ],
-        "tradesExecuted": 12,
-        "regime": "strong_bull",
-        "exposure": 0.8,
-        "avgTopScore": 81.22,
-        "pillarWeights": {
-          "momentum": 0.375,
-          "value": 0.375,
-          "fundamental": 0.0625,
-          "earningsMomentum": 0.1875,
-          "dcf": 0,
-          "valuation": 0
-        },
-        "adaptiveMeta": {
-          "icRollingStep": false,
-          "note": "adaptiveMode_fixed_static_weights"
-        },
-        "requestedTopN": 15,
-        "effectiveTargetN": 15,
-        "compositeScoreFloor": 55,
-        "rlAgent": {
-          "exposure": 0.8,
-          "positionCount": 15,
-          "sizingMethod": "score",
-          "rebalanceWait": "standard",
-          "stateIdx": 133,
-          "avgTopScore": 81.22,
-          "stateBins": {
-            "regimeBucket": 0,
-            "alphaBin": 2,
-            "breadthBin": 0,
-            "volBin": 1,
-            "signalBin": 1
-          },
-          "actionIdx": 35,
-          "explored": false,
-          "fallback": false,
-          "reward": -0.16041275717581344,
-          "bullFloorApplied": true
-        },
-        "adjustedTopN": 15
-      },
-      {
-        "date": "2026-03-16",
-        "portfolioValue": 10834.908962249756,
-        "holdings": [
-          "RTX",
-          "CSCO",
-          "XOM",
-          "WMT",
-          "JNJ",
-          "PEP",
-          "CVX"
-        ],
-        "topPicks": [
-          "CVX",
-          "CSCO",
-          "XOM",
-          "RTX",
-          "KO",
-          "HON",
-          "AMGN"
-        ],
-        "tradesExecuted": 9,
-        "regime": "caution",
-        "exposure": 0.5,
-        "avgTopScore": 73.53,
-        "pillarWeights": {
-          "momentum": 0.375,
-          "value": 0.375,
-          "fundamental": 0.0625,
-          "earningsMomentum": 0.1875,
-          "dcf": 0,
-          "valuation": 0
-        },
-        "adaptiveMeta": {
-          "icRollingStep": false,
-          "note": "adaptiveMode_fixed_static_weights"
-        },
-        "requestedTopN": 7,
-        "effectiveTargetN": 7,
-        "compositeScoreFloor": 55,
-        "rlAgent": {
-          "exposure": 0.5,
-          "positionCount": 7,
-          "sizingMethod": "invVol",
-          "rebalanceWait": "standard",
-          "stateIdx": 1380,
-          "avgTopScore": 73.53,
+          "stateIdx": 1444,
+          "avgTopScore": 73.44,
           "stateBins": {
             "regimeBucket": 3,
-            "alphaBin": 3,
+            "alphaBin": 4,
             "breadthBin": 2,
             "volBin": 1,
             "signalBin": 0
           },
-          "actionIdx": 1,
+          "actionIdx": 5,
           "explored": false,
           "fallback": false,
-          "reward": 0.3352771424080781
+          "reward": 0.8292500156993745
         },
-        "adjustedTopN": 7
+        "adjustedTopN": 10
       },
       {
         "date": "2026-06-15",
-        "portfolioValue": 11022.998943328857,
+        "portfolioValue": 11200.312070770264,
         "holdings": [
           "RTX",
           "CSCO",
           "JNJ",
-          "UPS",
-          "TXN",
-          "UNH",
-          "LIN"
+          "KO",
+          "AMGN",
+          "HON",
+          "UPS"
         ],
         "topPicks": [
           "LLY",
@@ -6575,10 +6630,10 @@
           "UNH",
           "LIN"
         ],
-        "tradesExecuted": 8,
+        "tradesExecuted": 5,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 78.78,
+        "avgTopScore": 78.74,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6600,7 +6655,7 @@
           "sizingMethod": "score",
           "rebalanceWait": "standard",
           "stateIdx": 793,
-          "avgTopScore": 78.78,
+          "avgTopScore": 78.74,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 0,
@@ -6611,24 +6666,21 @@
           "actionIdx": 2,
           "explored": false,
           "fallback": false,
-          "reward": -1.9986571902609183
+          "reward": -1.9047099799041396
         },
         "adjustedTopN": 7
       },
       {
         "date": "2026-09-15",
-        "portfolioValue": 10785.36894607544,
+        "portfolioValue": 11189.451536102295,
         "holdings": [
           "CSCO",
           "JNJ",
-          "TXN",
+          "KO",
           "CRM",
           "AAPL",
           "CVX",
-          "PM",
-          "V",
-          "KO",
-          "XOM"
+          "PM"
         ],
         "topPicks": [
           "CRM",
@@ -6637,16 +6689,12 @@
           "PM",
           "V",
           "KO",
-          "TMO",
-          "AMD",
-          "LLY",
-          "BRK-B",
-          "XOM"
+          "TMO"
         ],
-        "tradesExecuted": 11,
+        "tradesExecuted": 9,
         "regime": "pullback",
-        "exposure": 0.5,
-        "avgTopScore": 80.27,
+        "exposure": 0.8,
+        "avgTopScore": 80.13,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6659,29 +6707,29 @@
           "icRollingStep": false,
           "note": "adaptiveMode_fixed_static_weights"
         },
-        "requestedTopN": 11,
-        "effectiveTargetN": 11,
+        "requestedTopN": 7,
+        "effectiveTargetN": 7,
         "compositeScoreFloor": 55,
         "rlAgent": {
-          "exposure": 0.5,
-          "positionCount": 15,
-          "sizingMethod": "score",
+          "exposure": 0.8,
+          "positionCount": 7,
+          "sizingMethod": "equal",
           "rebalanceWait": "standard",
-          "stateIdx": 849,
-          "avgTopScore": 80.27,
+          "stateIdx": 913,
+          "avgTopScore": 80.13,
           "stateBins": {
             "regimeBucket": 2,
-            "alphaBin": 1,
+            "alphaBin": 2,
             "breadthBin": 1,
             "volBin": 0,
             "signalBin": 1
           },
-          "actionIdx": 11,
+          "actionIdx": 24,
           "explored": false,
           "fallback": false,
-          "reward": -0.8821858975211344
+          "reward": -0.19533588124370405
         },
-        "adjustedTopN": 11
+        "adjustedTopN": 7
       }
     ],
     "rebalanceLog": [
@@ -6719,7 +6767,7 @@
         "tradesExecuted": 11,
         "regime": "strong_bull",
         "exposure": 1,
-        "avgTopScore": 81.41,
+        "avgTopScore": 81.37,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6741,7 +6789,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 213,
-          "avgTopScore": 81.41,
+          "avgTopScore": 81.37,
           "stateBins": {
             "regimeBucket": 0,
             "alphaBin": 3,
@@ -6789,7 +6837,7 @@
         "tradesExecuted": 5,
         "regime": "pullback",
         "exposure": 0.8,
-        "avgTopScore": 85.21,
+        "avgTopScore": 85.18,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6811,7 +6859,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 850,
-          "avgTopScore": 85.21,
+          "avgTopScore": 85.18,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 1,
@@ -6916,8 +6964,8 @@
           "IBM",
           "AMZN",
           "AAPL",
-          "GOOGL",
-          "MA"
+          "AVGO",
+          "GOOGL"
         ],
         "topPicks": [
           "IBM",
@@ -6926,8 +6974,8 @@
           "AMZN",
           "WMT",
           "TSLA",
+          "AVGO",
           "COST",
-          "MSFT",
           "GOOGL",
           "MA",
           "MCD"
@@ -6935,7 +6983,7 @@
         "tradesExecuted": 7,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 82.97,
+        "avgTopScore": 83.01,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6957,7 +7005,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 930,
-          "avgTopScore": 82.97,
+          "avgTopScore": 83.01,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 2,
@@ -6974,7 +7022,7 @@
       },
       {
         "date": "2025-03-17",
-        "portfolioValue": 10373.2389793396,
+        "portfolioValue": 10301.558986663818,
         "holdings": [
           "IBM",
           "BRK-B",
@@ -6993,10 +7041,10 @@
           "AMGN",
           "PM"
         ],
-        "tradesExecuted": 16,
+        "tradesExecuted": 15,
         "regime": "bear",
         "exposure": 0.5,
-        "avgTopScore": 73.33,
+        "avgTopScore": 73.38,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7018,7 +7066,7 @@
           "sizingMethod": "equal",
           "rebalanceWait": "standard",
           "stateIdx": 1704,
-          "avgTopScore": 73.33,
+          "avgTopScore": 73.38,
           "stateBins": {
             "regimeBucket": 4,
             "alphaBin": 2,
@@ -7029,42 +7077,256 @@
           "actionIdx": 9,
           "explored": false,
           "fallback": false,
-          "reward": -0.1901179577793122,
+          "reward": -0.2916749046591014,
           "bearCapApplied": true
         },
         "adjustedTopN": 7
       },
       {
         "date": "2025-06-16",
-        "portfolioValue": 10372.168956756592,
+        "portfolioValue": 10454.628978729248,
         "holdings": [
           "IBM",
           "BRK-B",
           "RTX",
           "CSCO",
+          "AVGO",
           "MSFT",
           "ORCL",
-          "PM",
-          "KO",
-          "XOM",
-          "ABBV"
-        ],
-        "topPicks": [
-          "RTX",
-          "META",
-          "ORCL",
-          "INTU",
-          "IBM",
           "PM",
           "KO",
           "XOM",
           "ABBV",
           "ABT"
         ],
-        "tradesExecuted": 7,
+        "topPicks": [
+          "RTX",
+          "ORCL",
+          "META",
+          "AVGO",
+          "INTU",
+          "IBM",
+          "PM",
+          "KO",
+          "XOM",
+          "ABBV",
+          "ABT",
+          "LIN",
+          "V"
+        ],
+        "tradesExecuted": 8,
         "regime": "normal",
         "exposure": 0.5,
-        "avgTopScore": 79.42,
+        "avgTopScore": 79.36,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 13,
+        "effectiveTargetN": 13,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.5,
+          "positionCount": 15,
+          "sizingMethod": "score",
+          "rebalanceWait": "standard",
+          "stateIdx": 453,
+          "avgTopScore": 79.36,
+          "stateBins": {
+            "regimeBucket": 1,
+            "alphaBin": 1,
+            "breadthBin": 0,
+            "volBin": 1,
+            "signalBin": 1
+          },
+          "actionIdx": 11,
+          "explored": false,
+          "fallback": false,
+          "reward": -0.7262610374760448
+        },
+        "adjustedTopN": 13
+      },
+      {
+        "date": "2025-09-15",
+        "portfolioValue": 10974.378841400146,
+        "holdings": [
+          "IBM",
+          "BRK-B",
+          "RTX",
+          "CSCO",
+          "AVGO",
+          "MSFT",
+          "ORCL",
+          "XOM",
+          "ABBV",
+          "ABT"
+        ],
+        "topPicks": [
+          "ORCL",
+          "GOOGL",
+          "AVGO",
+          "RTX",
+          "XOM",
+          "BAC",
+          "GOOG"
+        ],
+        "tradesExecuted": 5,
+        "regime": "pullback",
+        "exposure": 0.8,
+        "avgTopScore": 81.35,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 7,
+        "effectiveTargetN": 7,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.8,
+          "positionCount": 7,
+          "sizingMethod": "equal",
+          "rebalanceWait": "standard",
+          "stateIdx": 913,
+          "avgTopScore": 81.35,
+          "stateBins": {
+            "regimeBucket": 2,
+            "alphaBin": 2,
+            "breadthBin": 1,
+            "volBin": 0,
+            "signalBin": 1
+          },
+          "actionIdx": 24,
+          "explored": false,
+          "fallback": false,
+          "reward": -0.47398617212058936
+        },
+        "adjustedTopN": 7
+      },
+      {
+        "date": "2025-12-15",
+        "portfolioValue": 10931.034589691162,
+        "holdings": [
+          "IBM",
+          "RTX",
+          "CSCO",
+          "XOM",
+          "ABBV",
+          "GOOGL",
+          "WMT",
+          "TSLA",
+          "GOOG",
+          "BAC",
+          "JNJ",
+          "PEP",
+          "AAPL",
+          "JPM",
+          "QCOM"
+        ],
+        "topPicks": [
+          "GOOGL",
+          "WMT",
+          "LLY",
+          "TSLA",
+          "GOOG",
+          "BAC",
+          "JNJ",
+          "RTX",
+          "PEP",
+          "AAPL",
+          "JPM",
+          "QCOM",
+          "DHR",
+          "NVDA",
+          "MRK"
+        ],
+        "tradesExecuted": 14,
+        "regime": "strong_bull",
+        "exposure": 0.85,
+        "avgTopScore": 81.18,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 15,
+        "effectiveTargetN": 15,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.85,
+          "positionCount": 15,
+          "sizingMethod": "score",
+          "rebalanceWait": "standard",
+          "stateIdx": 69,
+          "avgTopScore": 81.18,
+          "stateBins": {
+            "regimeBucket": 0,
+            "alphaBin": 1,
+            "breadthBin": 0,
+            "volBin": 1,
+            "signalBin": 1
+          },
+          "actionIdx": 47,
+          "explored": false,
+          "fallback": false,
+          "reward": -0.8320760606498281,
+          "bullFloorApplied": true
+        },
+        "adjustedTopN": 15
+      },
+      {
+        "date": "2026-03-16",
+        "portfolioValue": 11168.944555206299,
+        "holdings": [
+          "RTX",
+          "CSCO",
+          "XOM",
+          "WMT",
+          "JNJ",
+          "PEP",
+          "CVX",
+          "KO",
+          "AMGN",
+          "HON"
+        ],
+        "topPicks": [
+          "CVX",
+          "CSCO",
+          "XOM",
+          "RTX",
+          "KO",
+          "AMGN",
+          "HON",
+          "TXN",
+          "WMT",
+          "NEE"
+        ],
+        "tradesExecuted": 11,
+        "regime": "caution",
+        "exposure": 0.5,
+        "avgTopScore": 73.44,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7085,241 +7347,33 @@
           "positionCount": 10,
           "sizingMethod": "score",
           "rebalanceWait": "standard",
-          "stateIdx": 389,
-          "avgTopScore": 79.42,
-          "stateBins": {
-            "regimeBucket": 1,
-            "alphaBin": 0,
-            "breadthBin": 0,
-            "volBin": 1,
-            "signalBin": 1
-          },
-          "actionIdx": 5,
-          "explored": false,
-          "fallback": false,
-          "reward": -1.060860763649465
-        },
-        "adjustedTopN": 10
-      },
-      {
-        "date": "2025-09-15",
-        "portfolioValue": 10572.18883895874,
-        "holdings": [
-          "IBM",
-          "BRK-B",
-          "RTX",
-          "CSCO",
-          "MSFT",
-          "ORCL",
-          "XOM",
-          "ABBV",
-          "GOOGL",
-          "AVGO",
-          "BAC"
-        ],
-        "topPicks": [
-          "ORCL",
-          "GOOGL",
-          "AVGO",
-          "RTX",
-          "XOM",
-          "BAC",
-          "GOOG",
-          "JPM",
-          "AMZN",
-          "LOW",
-          "AMD"
-        ],
-        "tradesExecuted": 5,
-        "regime": "pullback",
-        "exposure": 0.5,
-        "avgTopScore": 81.35,
-        "pillarWeights": {
-          "momentum": 0.375,
-          "value": 0.375,
-          "fundamental": 0.0625,
-          "earningsMomentum": 0.1875,
-          "dcf": 0,
-          "valuation": 0
-        },
-        "adaptiveMeta": {
-          "icRollingStep": false,
-          "note": "adaptiveMode_fixed_static_weights"
-        },
-        "requestedTopN": 11,
-        "effectiveTargetN": 11,
-        "compositeScoreFloor": 55,
-        "rlAgent": {
-          "exposure": 0.5,
-          "positionCount": 15,
-          "sizingMethod": "score",
-          "rebalanceWait": "standard",
-          "stateIdx": 849,
-          "avgTopScore": 81.35,
-          "stateBins": {
-            "regimeBucket": 2,
-            "alphaBin": 1,
-            "breadthBin": 1,
-            "volBin": 0,
-            "signalBin": 1
-          },
-          "actionIdx": 11,
-          "explored": false,
-          "fallback": false,
-          "reward": -1.6922703792732487
-        },
-        "adjustedTopN": 11
-      },
-      {
-        "date": "2025-12-15",
-        "portfolioValue": 10900.428958892822,
-        "holdings": [
-          "IBM",
-          "RTX",
-          "CSCO",
-          "XOM",
-          "ABBV",
-          "GOOGL",
-          "BAC",
-          "WMT",
-          "TSLA",
-          "GOOG",
-          "JNJ",
-          "AAPL",
-          "PEP",
-          "JPM",
-          "QCOM"
-        ],
-        "topPicks": [
-          "GOOGL",
-          "WMT",
-          "TSLA",
-          "LLY",
-          "GOOG",
-          "BAC",
-          "RTX",
-          "JNJ",
-          "AAPL",
-          "PEP",
-          "JPM",
-          "QCOM",
-          "DHR",
-          "NVDA",
-          "MRK"
-        ],
-        "tradesExecuted": 12,
-        "regime": "strong_bull",
-        "exposure": 0.8,
-        "avgTopScore": 81.22,
-        "pillarWeights": {
-          "momentum": 0.375,
-          "value": 0.375,
-          "fundamental": 0.0625,
-          "earningsMomentum": 0.1875,
-          "dcf": 0,
-          "valuation": 0
-        },
-        "adaptiveMeta": {
-          "icRollingStep": false,
-          "note": "adaptiveMode_fixed_static_weights"
-        },
-        "requestedTopN": 15,
-        "effectiveTargetN": 15,
-        "compositeScoreFloor": 55,
-        "rlAgent": {
-          "exposure": 0.8,
-          "positionCount": 15,
-          "sizingMethod": "score",
-          "rebalanceWait": "standard",
-          "stateIdx": 133,
-          "avgTopScore": 81.22,
-          "stateBins": {
-            "regimeBucket": 0,
-            "alphaBin": 2,
-            "breadthBin": 0,
-            "volBin": 1,
-            "signalBin": 1
-          },
-          "actionIdx": 35,
-          "explored": false,
-          "fallback": false,
-          "reward": -0.16041275717581344,
-          "bullFloorApplied": true
-        },
-        "adjustedTopN": 15
-      },
-      {
-        "date": "2026-03-16",
-        "portfolioValue": 10834.908962249756,
-        "holdings": [
-          "RTX",
-          "CSCO",
-          "XOM",
-          "WMT",
-          "JNJ",
-          "PEP",
-          "CVX"
-        ],
-        "topPicks": [
-          "CVX",
-          "CSCO",
-          "XOM",
-          "RTX",
-          "KO",
-          "HON",
-          "AMGN"
-        ],
-        "tradesExecuted": 9,
-        "regime": "caution",
-        "exposure": 0.5,
-        "avgTopScore": 73.53,
-        "pillarWeights": {
-          "momentum": 0.375,
-          "value": 0.375,
-          "fundamental": 0.0625,
-          "earningsMomentum": 0.1875,
-          "dcf": 0,
-          "valuation": 0
-        },
-        "adaptiveMeta": {
-          "icRollingStep": false,
-          "note": "adaptiveMode_fixed_static_weights"
-        },
-        "requestedTopN": 7,
-        "effectiveTargetN": 7,
-        "compositeScoreFloor": 55,
-        "rlAgent": {
-          "exposure": 0.5,
-          "positionCount": 7,
-          "sizingMethod": "invVol",
-          "rebalanceWait": "standard",
-          "stateIdx": 1380,
-          "avgTopScore": 73.53,
+          "stateIdx": 1444,
+          "avgTopScore": 73.44,
           "stateBins": {
             "regimeBucket": 3,
-            "alphaBin": 3,
+            "alphaBin": 4,
             "breadthBin": 2,
             "volBin": 1,
             "signalBin": 0
           },
-          "actionIdx": 1,
+          "actionIdx": 5,
           "explored": false,
           "fallback": false,
-          "reward": 0.3352771424080781
+          "reward": 0.8292500156993745
         },
-        "adjustedTopN": 7
+        "adjustedTopN": 10
       },
       {
         "date": "2026-06-15",
-        "portfolioValue": 11022.998943328857,
+        "portfolioValue": 11200.312070770264,
         "holdings": [
           "RTX",
           "CSCO",
           "JNJ",
-          "UPS",
-          "TXN",
-          "UNH",
-          "LIN"
+          "KO",
+          "AMGN",
+          "HON",
+          "UPS"
         ],
         "topPicks": [
           "LLY",
@@ -7330,10 +7384,10 @@
           "UNH",
           "LIN"
         ],
-        "tradesExecuted": 8,
+        "tradesExecuted": 5,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 78.78,
+        "avgTopScore": 78.74,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7355,7 +7409,7 @@
           "sizingMethod": "score",
           "rebalanceWait": "standard",
           "stateIdx": 793,
-          "avgTopScore": 78.78,
+          "avgTopScore": 78.74,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 0,
@@ -7366,24 +7420,21 @@
           "actionIdx": 2,
           "explored": false,
           "fallback": false,
-          "reward": -1.9986571902609183
+          "reward": -1.9047099799041396
         },
         "adjustedTopN": 7
       },
       {
         "date": "2026-09-15",
-        "portfolioValue": 10785.36894607544,
+        "portfolioValue": 11189.451536102295,
         "holdings": [
           "CSCO",
           "JNJ",
-          "TXN",
+          "KO",
           "CRM",
           "AAPL",
           "CVX",
-          "PM",
-          "V",
-          "KO",
-          "XOM"
+          "PM"
         ],
         "topPicks": [
           "CRM",
@@ -7392,16 +7443,12 @@
           "PM",
           "V",
           "KO",
-          "TMO",
-          "AMD",
-          "LLY",
-          "BRK-B",
-          "XOM"
+          "TMO"
         ],
-        "tradesExecuted": 11,
+        "tradesExecuted": 9,
         "regime": "pullback",
-        "exposure": 0.5,
-        "avgTopScore": 80.27,
+        "exposure": 0.8,
+        "avgTopScore": 80.13,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7414,29 +7461,29 @@
           "icRollingStep": false,
           "note": "adaptiveMode_fixed_static_weights"
         },
-        "requestedTopN": 11,
-        "effectiveTargetN": 11,
+        "requestedTopN": 7,
+        "effectiveTargetN": 7,
         "compositeScoreFloor": 55,
         "rlAgent": {
-          "exposure": 0.5,
-          "positionCount": 15,
-          "sizingMethod": "score",
+          "exposure": 0.8,
+          "positionCount": 7,
+          "sizingMethod": "equal",
           "rebalanceWait": "standard",
-          "stateIdx": 849,
-          "avgTopScore": 80.27,
+          "stateIdx": 913,
+          "avgTopScore": 80.13,
           "stateBins": {
             "regimeBucket": 2,
-            "alphaBin": 1,
+            "alphaBin": 2,
             "breadthBin": 1,
             "volBin": 0,
             "signalBin": 1
           },
-          "actionIdx": 11,
+          "actionIdx": 24,
           "explored": false,
           "fallback": false,
-          "reward": -0.8821858975211344
+          "reward": -0.19533588124370405
         },
-        "adjustedTopN": 11
+        "adjustedTopN": 7
       }
     ],
     "currentHoldings": [
@@ -7463,11 +7510,11 @@
         "congressNetBuys": 0
       },
       {
-        "ticker": "TXN",
-        "shares": 2,
-        "entryPrice": 313.3399963378906,
-        "currentPrice": 263.42999267578125,
-        "return": -15.928385857351213,
+        "ticker": "KO",
+        "shares": 14,
+        "entryPrice": 83.26499938964844,
+        "currentPrice": 88.70999908447266,
+        "return": 6.539361958490743,
         "congressScore": 0,
         "congressSentiment": "neutral",
         "congressPoliticians": [],
@@ -7475,7 +7522,7 @@
       },
       {
         "ticker": "CRM",
-        "shares": 2,
+        "shares": 5,
         "entryPrice": 255.64999389648438,
         "currentPrice": 255.64999389648438,
         "return": 0,
@@ -7486,7 +7533,7 @@
       },
       {
         "ticker": "AAPL",
-        "shares": 1,
+        "shares": 3,
         "entryPrice": 331.3399963378906,
         "currentPrice": 331.3399963378906,
         "return": 0,
@@ -7497,7 +7544,7 @@
       },
       {
         "ticker": "CVX",
-        "shares": 2,
+        "shares": 5,
         "entryPrice": 217.77000427246094,
         "currentPrice": 217.77000427246094,
         "return": 0,
@@ -7508,42 +7555,9 @@
       },
       {
         "ticker": "PM",
-        "shares": 2,
+        "shares": 6,
         "entryPrice": 194.11000061035156,
         "currentPrice": 194.11000061035156,
-        "return": 0,
-        "congressScore": 0,
-        "congressSentiment": "neutral",
-        "congressPoliticians": [],
-        "congressNetBuys": 0
-      },
-      {
-        "ticker": "V",
-        "shares": 1,
-        "entryPrice": 375.6199951171875,
-        "currentPrice": 375.6199951171875,
-        "return": 0,
-        "congressScore": 0,
-        "congressSentiment": "neutral",
-        "congressPoliticians": [],
-        "congressNetBuys": 0
-      },
-      {
-        "ticker": "KO",
-        "shares": 5,
-        "entryPrice": 88.70999908447266,
-        "currentPrice": 88.70999908447266,
-        "return": 0,
-        "congressScore": 0,
-        "congressSentiment": "neutral",
-        "congressPoliticians": [],
-        "congressNetBuys": 0
-      },
-      {
-        "ticker": "XOM",
-        "shares": 2,
-        "entryPrice": 169.32000732421875,
-        "currentPrice": 169.32000732421875,
         "return": 0,
         "congressScore": 0,
         "congressSentiment": "neutral",
@@ -7572,7 +7586,7 @@
         "benchmarkStaleWarning": null
       }
     },
-    "computedAt": "2026-12-09T05:59:36.076Z",
+    "computedAt": "2026-12-10T09:52:03.807Z",
     "cached": false
   }
 }
