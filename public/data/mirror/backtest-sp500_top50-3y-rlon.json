@@ -1,5 +1,5 @@
 {
-  "_snapshotTs": 1797413660525,
+  "_snapshotTs": 1797472359583,
   "_snapshotData": {
     "success": true,
     "strategy": "full_composite",
@@ -21,7 +21,7 @@
     "pitDetail": {
       "ok": 52,
       "fallback": 0,
-      "stale": 47
+      "stale": 46
     },
     "adaptiveMode": "fixed",
     "positionSizing": "invVol",
@@ -33,7 +33,7 @@
     "rlAgent": true,
     "rlEnabled": true,
     "rlOverrideStats": {
-      "totalRebalancesWithRl": 11,
+      "totalRebalancesWithRl": 12,
       "divergedExposure": 8,
       "divergedPositionCount": 5,
       "divergedSizing": 6,
@@ -293,6 +293,20 @@
         "sizingMethod": "equal",
         "rebalanceWait": "standard",
         "reward": -0.5679404670744017
+      },
+      {
+        "date": "2026-12-15",
+        "stateIdx": 1788,
+        "actionIdx": 4,
+        "explored": false,
+        "fallback": false,
+        "epsilon": 0,
+        "trainForcedRandom": false,
+        "exposure": 0.5,
+        "positionCount": 10,
+        "sizingMethod": "invVol",
+        "rebalanceWait": "standard",
+        "reward": 0.023367149063736645
       }
     ],
     "activeWeights": {
@@ -324,14 +338,14 @@
         {
           "name": "fundamental",
           "label": "Quality",
-          "ic": -0.0218,
+          "ic": -0.0492,
           "icConfidence": {
-            "lower": -0.1942,
-            "upper": 0.1506,
+            "lower": -0.2142,
+            "upper": 0.1157,
             "significant": false
           },
-          "spread": -0.07,
-          "contribution": 139.94,
+          "spread": -0.88,
+          "contribution": 129.37,
           "originalWeight": 0.11764705882352942,
           "suggestedWeight": 0.118,
           "color": "#22c55e"
@@ -339,13 +353,13 @@
         {
           "name": "dcf",
           "label": "DCF",
-          "ic": -0.0244,
+          "ic": -0.027,
           "icConfidence": {
-            "lower": -0.2288,
-            "upper": 0.18,
+            "lower": -0.2127,
+            "upper": 0.1588,
             "significant": false
           },
-          "spread": -2.4,
+          "spread": -2.57,
           "contribution": 0,
           "originalWeight": 0,
           "suggestedWeight": 0,
@@ -354,13 +368,13 @@
         {
           "name": "valuation",
           "label": "Valuation",
-          "ic": 0.0538,
+          "ic": 0.0585,
           "icConfidence": {
-            "lower": -0.0993,
-            "upper": 0.2069,
+            "lower": -0.0803,
+            "upper": 0.1973,
             "significant": false
           },
-          "spread": 1.1,
+          "spread": 1.31,
           "contribution": 0,
           "originalWeight": 0,
           "suggestedWeight": 0,
@@ -369,14 +383,14 @@
         {
           "name": "momentum",
           "label": "Momentum",
-          "ic": -0.0455,
+          "ic": -0.0537,
           "icConfidence": {
-            "lower": -0.1371,
-            "upper": 0.046,
+            "lower": -0.1385,
+            "upper": 0.0312,
             "significant": false
           },
-          "spread": -2.02,
-          "contribution": 821.04,
+          "spread": -2.26,
+          "contribution": 738.4,
           "originalWeight": 0.35294117647058826,
           "suggestedWeight": 0.353,
           "color": "#06b6d4"
@@ -384,14 +398,14 @@
         {
           "name": "value",
           "label": "Value",
-          "ic": -0.0492,
+          "ic": -0.067,
           "icConfidence": {
-            "lower": -0.1537,
-            "upper": 0.0552,
+            "lower": -0.1676,
+            "upper": 0.0337,
             "significant": false
           },
-          "spread": -1.23,
-          "contribution": 586.52,
+          "spread": -1.73,
+          "contribution": 529.76,
           "originalWeight": 0.35294117647058826,
           "suggestedWeight": 0.353,
           "color": "#8b5cf6"
@@ -399,23 +413,23 @@
         {
           "name": "earningsMomentum",
           "label": "Earnings momentum",
-          "ic": 0.0014,
+          "ic": 0.008,
           "icConfidence": {
-            "lower": -0.0722,
-            "upper": 0.075,
+            "lower": -0.0596,
+            "upper": 0.0756,
             "significant": false
           },
-          "spread": 0.89,
-          "contribution": 243.65,
+          "spread": 0.84,
+          "contribution": 200.32,
           "originalWeight": 0.17647058823529413,
           "suggestedWeight": 0.176,
           "color": "#ec4899"
         }
       ],
-      "totalContribution": 1791.15,
-      "periodsAnalyzed": 10,
+      "totalContribution": 1597.85,
+      "periodsAnalyzed": 11,
       "avgStocksPerPeriod": 42,
-      "insight": "Valuation had the highest average IC (+0.054, spread +1.1%/period). Value averaged negative IC (-0.049) — adaptive weights should not increase that pillar when IC stays negative. Suggested blend vs effective ranking mix: Valuation 0% → 0%.",
+      "insight": "Valuation had the highest average IC (+0.059, spread +1.3%/period). Value averaged negative IC (-0.067) — adaptive weights should not increase that pillar when IC stays negative. Suggested blend vs effective ranking mix: Valuation 0% → 0%.",
       "suggestedWeights": {
         "fundamental": 0.118,
         "dcf": 0,
@@ -440,15 +454,15 @@
     },
     "riskManagement": {
       "regimeSummary": {
-        "totalPeriods": 11,
+        "totalPeriods": 12,
         "regimes": {
           "strong_bull": 3,
           "pullback": 5,
-          "bear": 1,
+          "bear": 2,
           "normal": 1,
           "caution": 1
         },
-        "avgExposure": 0.68,
+        "avgExposure": 0.66,
         "exposureMap": {
           "strong_bull": 1,
           "normal": 0.95,
@@ -581,7 +595,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "JNJ": {
+      "AMGN": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -589,7 +603,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "TXN": {
+      "META": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -597,7 +611,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "AAPL": {
+      "MA": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -605,7 +619,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "CVX": {
+      "KO": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -613,7 +627,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "PM": {
+      "IBM": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -637,7 +651,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "NVDA": {
+      "TMO": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -645,7 +659,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "TMO": {
+      "NVDA": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -662,6 +676,14 @@
         "politicians": []
       },
       "BAC": {
+        "score": 0,
+        "sentiment": "neutral",
+        "hasSignal": false,
+        "netBuys": 0,
+        "netSells": 0,
+        "politicians": []
+      },
+      "TXN": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -733,15 +755,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "IBM": {
-        "score": 0,
-        "sentiment": "neutral",
-        "hasSignal": false,
-        "netBuys": 0,
-        "netSells": 0,
-        "politicians": []
-      },
-      "META": {
+      "AAPL": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -781,6 +795,14 @@
         "netSells": 0,
         "politicians": []
       },
+      "CVX": {
+        "score": 0,
+        "sentiment": "neutral",
+        "hasSignal": false,
+        "netBuys": 0,
+        "netSells": 0,
+        "politicians": []
+      },
       "ABBV": {
         "score": 0,
         "sentiment": "neutral",
@@ -789,15 +811,7 @@
         "netSells": 0,
         "politicians": []
       },
-      "AMGN": {
-        "score": 0,
-        "sentiment": "neutral",
-        "hasSignal": false,
-        "netBuys": 0,
-        "netSells": 0,
-        "politicians": []
-      },
-      "KO": {
+      "PM": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -830,6 +844,14 @@
         "politicians": []
       },
       "GOOG": {
+        "score": 0,
+        "sentiment": "neutral",
+        "hasSignal": false,
+        "netBuys": 0,
+        "netSells": 0,
+        "politicians": []
+      },
+      "JNJ": {
         "score": 0,
         "sentiment": "neutral",
         "hasSignal": false,
@@ -913,12 +935,12 @@
         "numPeriods": 15
       },
       "bear": {
-        "daysInRegime": 37,
-        "return": -10.99,
-        "alpha": 5.38,
+        "daysInRegime": 38,
+        "return": -11.59,
+        "alpha": 5.82,
         "sharpe": null,
-        "maxDD": -10.99,
-        "benchmarkReturn": -16.37,
+        "maxDD": -11.59,
+        "benchmarkReturn": -17.41,
         "numPeriods": 8
       }
     },
@@ -926,8 +948,8 @@
       "positiveAlphaRegimes": 2,
       "totalRegimesObserved": 5,
       "worstRegimeAlpha": -17.27,
-      "bestRegimeAlpha": 5.38,
-      "alphaRange": 22.65,
+      "bestRegimeAlpha": 5.82,
+      "alphaRange": 23.09,
       "robustnessScore": 0.4
     },
     "inflationSource": "constant_fallback",
@@ -936,30 +958,30 @@
     "inflationDetail": "Set FRED_API_KEY for official U.S. CPI (free key: fred.stlouisfed.org/docs/api/api_key.html). Using ~3%/yr compound fallback.",
     "inflationBaselineAnnualPct": 3,
     "performance": {
-      "totalReturn": "4.70",
-      "annualizedReturn": "1.68",
-      "benchmarkReturn": "33.80",
-      "benchmarkAnnualized": "11.17",
-      "alpha": "-9.48",
-      "sharpe": "-0.26",
-      "benchmarkSharpe": "0.49",
+      "totalReturn": "3.99",
+      "annualizedReturn": "1.43",
+      "benchmarkReturn": "32.13",
+      "benchmarkAnnualized": "10.65",
+      "alpha": "-9.22",
+      "sharpe": "-0.29",
+      "benchmarkSharpe": "0.46",
       "maxDrawdown": "-14.50",
       "benchmarkMaxDD": "-16.51",
       "annualizedVol": "9.94",
-      "benchmarkVol": "13.91",
-      "winRate": "31.3",
+      "benchmarkVol": "13.92",
+      "winRate": "30.2",
       "avgWin": "19.5",
-      "avgLoss": "-11.3",
+      "avgLoss": "-11.1",
       "hitRate": "26.5",
-      "totalTrades": 102,
+      "totalTrades": 112,
       "totalStops": 11,
-      "period": "2024-03-15 to 2026-12-14",
+      "period": "2024-03-15 to 2026-12-15",
       "years": "2.8",
       "aggressiveMetrics": null,
-      "nameSwapsTotal": 37,
-      "nameSwapsPerRebalance": 3.3636,
-      "monthlyTurnover": 1.1209,
-      "avgHoldingPeriodDays": 176.3,
+      "nameSwapsTotal": 42,
+      "nameSwapsPerRebalance": 3.5,
+      "monthlyTurnover": 1.2711,
+      "avgHoldingPeriodDays": 175.1,
       "oneMonthSellCount": 0,
       "oneMonthSellAvgReturnPct": 0,
       "rebuyWithin60d": 0,
@@ -5111,6 +5133,12 @@
         "portfolio": 10469.8615045166,
         "benchmark": 13380.106737090624,
         "cashInflationAdjusted": 10846.434335885786
+      },
+      {
+        "date": "2026-12-15",
+        "portfolio": 10398.51142211914,
+        "benchmark": 13213.058520907582,
+        "cashInflationAdjusted": 10847.312147195602
       }
     ],
     "monthlyReturns": [
@@ -5281,8 +5309,8 @@
       },
       {
         "month": "2026-12",
-        "portfolio": 0.032007339742974907,
-        "benchmark": -3.717268561280087
+        "portfolio": -0.6496914547439548,
+        "benchmark": -4.919341074758883
       }
     ],
     "monthlyEventsSummary": [
@@ -5380,6 +5408,11 @@
         "month": "2026-11",
         "rebalances": 0,
         "stops": 1
+      },
+      {
+        "month": "2026-12",
+        "rebalances": 1,
+        "stops": 0
       }
     ],
     "trades": [
@@ -5403,20 +5436,20 @@
       },
       {
         "type": "BUY",
+        "ticker": "TMO",
+        "shares": 1,
+        "price": 584.1500244140625,
+        "cost": 584.1500244140625,
+        "score": 83.1125,
+        "date": "2024-03-15"
+      },
+      {
+        "type": "BUY",
         "ticker": "NVDA",
         "shares": 4,
         "price": 87.83699798583984,
         "cost": 351.3479919433594,
         "score": 82.95416666666667,
-        "date": "2024-03-15"
-      },
-      {
-        "type": "BUY",
-        "ticker": "TMO",
-        "shares": 1,
-        "price": 584.1500244140625,
-        "cost": 584.1500244140625,
-        "score": 82.94583333333333,
         "date": "2024-03-15"
       },
       {
@@ -5461,7 +5494,7 @@
         "shares": 5,
         "price": 190.3000030517578,
         "cost": 951.5000152587891,
-        "score": 80.68333333333332,
+        "score": 80.51666666666667,
         "date": "2024-03-15"
       },
       {
@@ -6079,20 +6112,20 @@
       },
       {
         "type": "BUY",
-        "ticker": "JPM",
-        "shares": 1,
-        "price": 320.0199890136719,
-        "cost": 320.0199890136719,
-        "score": 79.96363636363635,
-        "date": "2025-12-15"
-      },
-      {
-        "type": "BUY",
         "ticker": "QCOM",
         "shares": 2,
         "price": 179.25999450683594,
         "cost": 358.5199890136719,
         "score": 79.9125,
+        "date": "2025-12-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "JPM",
+        "shares": 1,
+        "price": 320.0199890136719,
+        "cost": 320.0199890136719,
+        "score": 79.79318181818181,
         "date": "2025-12-15"
       },
       {
@@ -6344,6 +6377,101 @@
         "proceeds": 736.271982421875,
         "holdingReturn": -0.27999999999999997,
         "holdingDays": 65
+      },
+      {
+        "type": "SELL",
+        "ticker": "JNJ",
+        "shares": 2,
+        "price": 255.6699981689453,
+        "proceeds": 511.3399963378906,
+        "holdingReturn": 0.19377130482703392,
+        "holdingDays": 365,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "SELL",
+        "ticker": "TXN",
+        "shares": 2,
+        "price": 259.0400085449219,
+        "proceeds": 518.0800170898438,
+        "holdingReturn": -0.17329414829766668,
+        "holdingDays": 183,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "SELL",
+        "ticker": "AAPL",
+        "shares": 3,
+        "price": 327.67999267578125,
+        "proceeds": 983.0399780273438,
+        "holdingReturn": -0.011046066585867324,
+        "holdingDays": 91,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "SELL",
+        "ticker": "CVX",
+        "shares": 5,
+        "price": 191.4199981689453,
+        "proceeds": 957.0999908447266,
+        "holdingReturn": -0.12099924501332175,
+        "holdingDays": 91,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "SELL",
+        "ticker": "PM",
+        "shares": 6,
+        "price": 180.5,
+        "proceeds": 1083,
+        "holdingReturn": -0.07011488623747789,
+        "holdingDays": 91,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "AMGN",
+        "shares": 1,
+        "price": 464.0799865722656,
+        "cost": 464.0799865722656,
+        "score": 78.00797413793103,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "META",
+        "shares": 1,
+        "price": 657.719970703125,
+        "cost": 657.719970703125,
+        "score": 77.58168103448276,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "MA",
+        "shares": 1,
+        "price": 639.8800048828125,
+        "cost": 639.8800048828125,
+        "score": 77.12758620689655,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "KO",
+        "shares": 7,
+        "price": 93.33000183105469,
+        "cost": 653.3100128173828,
+        "score": 76.70193965517241,
+        "date": "2026-12-15"
+      },
+      {
+        "type": "BUY",
+        "ticker": "IBM",
+        "shares": 2,
+        "price": 265.6400146484375,
+        "cost": 531.280029296875,
+        "score": 75.10711206896552,
+        "date": "2026-12-15"
       }
     ],
     "rebalances": [
@@ -6353,8 +6481,8 @@
         "holdings": [
           "QCOM",
           "LIN",
-          "NVDA",
           "TMO",
+          "NVDA",
           "HD",
           "BAC",
           "TXN",
@@ -6366,8 +6494,8 @@
         "topPicks": [
           "QCOM",
           "LIN",
-          "NVDA",
           "TMO",
+          "NVDA",
           "HD",
           "BAC",
           "TXN",
@@ -6425,8 +6553,8 @@
         "holdings": [
           "QCOM",
           "LIN",
-          "NVDA",
           "TMO",
+          "NVDA",
           "BAC",
           "TXN",
           "AMD",
@@ -6794,7 +6922,7 @@
         "tradesExecuted": 5,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 81.37,
+        "avgTopScore": 81.36,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6816,7 +6944,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 785,
-          "avgTopScore": 81.37,
+          "avgTopScore": 81.36,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 0,
@@ -6847,8 +6975,8 @@
           "JNJ",
           "PEP",
           "AAPL",
-          "JPM",
           "QCOM",
+          "JPM",
           "DHR"
         ],
         "topPicks": [
@@ -6862,8 +6990,8 @@
           "PEP",
           "AAPL",
           "RTX",
-          "JPM",
           "QCOM",
+          "JPM",
           "DHR",
           "NVDA",
           "MRK"
@@ -6871,7 +6999,7 @@
         "tradesExecuted": 13,
         "regime": "strong_bull",
         "exposure": 0.8,
-        "avgTopScore": 81.31,
+        "avgTopScore": 81.3,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -6893,7 +7021,7 @@
           "sizingMethod": "score",
           "rebalanceWait": "standard",
           "stateIdx": 133,
-          "avgTopScore": 81.31,
+          "avgTopScore": 81.3,
           "stateBins": {
             "regimeBucket": 0,
             "alphaBin": 2,
@@ -6994,7 +7122,7 @@
         "tradesExecuted": 6,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 78.88,
+        "avgTopScore": 78.87,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7016,7 +7144,7 @@
           "sizingMethod": "score",
           "rebalanceWait": "standard",
           "stateIdx": 793,
-          "avgTopScore": 78.88,
+          "avgTopScore": 78.87,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 0,
@@ -7055,7 +7183,7 @@
         "tradesExecuted": 8,
         "regime": "pullback",
         "exposure": 0.8,
-        "avgTopScore": 80.11,
+        "avgTopScore": 80.12,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7077,7 +7205,7 @@
           "sizingMethod": "equal",
           "rebalanceWait": "standard",
           "stateIdx": 913,
-          "avgTopScore": 80.11,
+          "avgTopScore": 80.12,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 2,
@@ -7089,6 +7217,67 @@
           "explored": false,
           "fallback": false,
           "reward": -0.5679404670744017
+        },
+        "adjustedTopN": 7
+      },
+      {
+        "date": "2026-12-15",
+        "portfolioValue": 10398.51142211914,
+        "holdings": [
+          "CSCO",
+          "AMGN",
+          "META",
+          "MA",
+          "KO",
+          "IBM"
+        ],
+        "topPicks": [
+          "CSCO",
+          "LLY",
+          "AMGN",
+          "META",
+          "MA",
+          "KO",
+          "IBM"
+        ],
+        "tradesExecuted": 10,
+        "regime": "bear",
+        "exposure": 0.5,
+        "avgTopScore": 74.72,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 7,
+        "effectiveTargetN": 7,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.5,
+          "positionCount": 10,
+          "sizingMethod": "invVol",
+          "rebalanceWait": "standard",
+          "stateIdx": 1788,
+          "avgTopScore": 74.72,
+          "stateBins": {
+            "regimeBucket": 4,
+            "alphaBin": 3,
+            "breadthBin": 3,
+            "volBin": 3,
+            "signalBin": 0
+          },
+          "actionIdx": 4,
+          "explored": false,
+          "fallback": false,
+          "reward": 0.023367149063736645,
+          "bearCapApplied": true
         },
         "adjustedTopN": 7
       }
@@ -7100,8 +7289,8 @@
         "holdings": [
           "QCOM",
           "LIN",
-          "NVDA",
           "TMO",
+          "NVDA",
           "HD",
           "BAC",
           "TXN",
@@ -7113,8 +7302,8 @@
         "topPicks": [
           "QCOM",
           "LIN",
-          "NVDA",
           "TMO",
+          "NVDA",
           "HD",
           "BAC",
           "TXN",
@@ -7172,8 +7361,8 @@
         "holdings": [
           "QCOM",
           "LIN",
-          "NVDA",
           "TMO",
+          "NVDA",
           "BAC",
           "TXN",
           "AMD",
@@ -7541,7 +7730,7 @@
         "tradesExecuted": 5,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 81.37,
+        "avgTopScore": 81.36,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7563,7 +7752,7 @@
           "sizingMethod": "invVol",
           "rebalanceWait": "standard",
           "stateIdx": 785,
-          "avgTopScore": 81.37,
+          "avgTopScore": 81.36,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 0,
@@ -7594,8 +7783,8 @@
           "JNJ",
           "PEP",
           "AAPL",
-          "JPM",
           "QCOM",
+          "JPM",
           "DHR"
         ],
         "topPicks": [
@@ -7609,8 +7798,8 @@
           "PEP",
           "AAPL",
           "RTX",
-          "JPM",
           "QCOM",
+          "JPM",
           "DHR",
           "NVDA",
           "MRK"
@@ -7618,7 +7807,7 @@
         "tradesExecuted": 13,
         "regime": "strong_bull",
         "exposure": 0.8,
-        "avgTopScore": 81.31,
+        "avgTopScore": 81.3,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7640,7 +7829,7 @@
           "sizingMethod": "score",
           "rebalanceWait": "standard",
           "stateIdx": 133,
-          "avgTopScore": 81.31,
+          "avgTopScore": 81.3,
           "stateBins": {
             "regimeBucket": 0,
             "alphaBin": 2,
@@ -7741,7 +7930,7 @@
         "tradesExecuted": 6,
         "regime": "pullback",
         "exposure": 0.5,
-        "avgTopScore": 78.88,
+        "avgTopScore": 78.87,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7763,7 +7952,7 @@
           "sizingMethod": "score",
           "rebalanceWait": "standard",
           "stateIdx": 793,
-          "avgTopScore": 78.88,
+          "avgTopScore": 78.87,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 0,
@@ -7802,7 +7991,7 @@
         "tradesExecuted": 8,
         "regime": "pullback",
         "exposure": 0.8,
-        "avgTopScore": 80.11,
+        "avgTopScore": 80.12,
         "pillarWeights": {
           "momentum": 0.375,
           "value": 0.375,
@@ -7824,7 +8013,7 @@
           "sizingMethod": "equal",
           "rebalanceWait": "standard",
           "stateIdx": 913,
-          "avgTopScore": 80.11,
+          "avgTopScore": 80.12,
           "stateBins": {
             "regimeBucket": 2,
             "alphaBin": 2,
@@ -7838,6 +8027,67 @@
           "reward": -0.5679404670744017
         },
         "adjustedTopN": 7
+      },
+      {
+        "date": "2026-12-15",
+        "portfolioValue": 10398.51142211914,
+        "holdings": [
+          "CSCO",
+          "AMGN",
+          "META",
+          "MA",
+          "KO",
+          "IBM"
+        ],
+        "topPicks": [
+          "CSCO",
+          "LLY",
+          "AMGN",
+          "META",
+          "MA",
+          "KO",
+          "IBM"
+        ],
+        "tradesExecuted": 10,
+        "regime": "bear",
+        "exposure": 0.5,
+        "avgTopScore": 74.72,
+        "pillarWeights": {
+          "momentum": 0.375,
+          "value": 0.375,
+          "fundamental": 0.0625,
+          "earningsMomentum": 0.1875,
+          "dcf": 0,
+          "valuation": 0
+        },
+        "adaptiveMeta": {
+          "icRollingStep": false,
+          "note": "adaptiveMode_fixed_static_weights"
+        },
+        "requestedTopN": 7,
+        "effectiveTargetN": 7,
+        "compositeScoreFloor": 55,
+        "rlAgent": {
+          "exposure": 0.5,
+          "positionCount": 10,
+          "sizingMethod": "invVol",
+          "rebalanceWait": "standard",
+          "stateIdx": 1788,
+          "avgTopScore": 74.72,
+          "stateBins": {
+            "regimeBucket": 4,
+            "alphaBin": 3,
+            "breadthBin": 3,
+            "volBin": 3,
+            "signalBin": 0
+          },
+          "actionIdx": 4,
+          "explored": false,
+          "fallback": false,
+          "reward": 0.023367149063736645,
+          "bearCapApplied": true
+        },
+        "adjustedTopN": 7
       }
     ],
     "currentHoldings": [
@@ -7845,63 +8095,63 @@
         "ticker": "CSCO",
         "shares": 12,
         "entryPrice": 60.88999938964844,
-        "currentPrice": 119.01000213623047,
-        "return": 95.45081840888092,
+        "currentPrice": 118.44000244140625,
+        "return": 94.51470459620592,
         "congressScore": 0,
         "congressSentiment": "neutral",
         "congressPoliticians": [],
         "congressNetBuys": 0
       },
       {
-        "ticker": "JNJ",
+        "ticker": "AMGN",
+        "shares": 1,
+        "entryPrice": 464.0799865722656,
+        "currentPrice": 464.0799865722656,
+        "return": 0,
+        "congressScore": 0,
+        "congressSentiment": "neutral",
+        "congressPoliticians": [],
+        "congressNetBuys": 0
+      },
+      {
+        "ticker": "META",
+        "shares": 1,
+        "entryPrice": 657.719970703125,
+        "currentPrice": 657.719970703125,
+        "return": 0,
+        "congressScore": 0,
+        "congressSentiment": "neutral",
+        "congressPoliticians": [],
+        "congressNetBuys": 0
+      },
+      {
+        "ticker": "MA",
+        "shares": 1,
+        "entryPrice": 639.8800048828125,
+        "currentPrice": 639.8800048828125,
+        "return": 0,
+        "congressScore": 0,
+        "congressSentiment": "neutral",
+        "congressPoliticians": [],
+        "congressNetBuys": 0
+      },
+      {
+        "ticker": "KO",
+        "shares": 7,
+        "entryPrice": 93.33000183105469,
+        "currentPrice": 93.33000183105469,
+        "return": 0,
+        "congressScore": 0,
+        "congressSentiment": "neutral",
+        "congressPoliticians": [],
+        "congressNetBuys": 0
+      },
+      {
+        "ticker": "IBM",
         "shares": 2,
-        "entryPrice": 214.1699981689453,
-        "currentPrice": 259.5400085449219,
-        "return": 21.18411110980493,
-        "congressScore": 0,
-        "congressSentiment": "neutral",
-        "congressPoliticians": [],
-        "congressNetBuys": 0
-      },
-      {
-        "ticker": "TXN",
-        "shares": 2,
-        "entryPrice": 313.3399963378906,
-        "currentPrice": 261.8500061035156,
-        "return": -16.432626168429103,
-        "congressScore": 0,
-        "congressSentiment": "neutral",
-        "congressPoliticians": [],
-        "congressNetBuys": 0
-      },
-      {
-        "ticker": "AAPL",
-        "shares": 3,
-        "entryPrice": 331.3399963378906,
-        "currentPrice": 332.6700134277344,
-        "return": 0.40140553647119565,
-        "congressScore": 0,
-        "congressSentiment": "neutral",
-        "congressPoliticians": [],
-        "congressNetBuys": 0
-      },
-      {
-        "ticker": "CVX",
-        "shares": 5,
-        "entryPrice": 217.77000427246094,
-        "currentPrice": 196.8800048828125,
-        "return": -9.592689066356497,
-        "congressScore": 0,
-        "congressSentiment": "neutral",
-        "congressPoliticians": [],
-        "congressNetBuys": 0
-      },
-      {
-        "ticker": "PM",
-        "shares": 6,
-        "entryPrice": 194.11000061035156,
-        "currentPrice": 181.97999572753906,
-        "return": -6.2490365486947645,
+        "entryPrice": 265.6400146484375,
+        "currentPrice": 265.6400146484375,
+        "return": 0,
         "congressScore": 0,
         "congressSentiment": "neutral",
         "congressPoliticians": [],
@@ -7929,7 +8179,7 @@
         "benchmarkStaleWarning": null
       }
     },
-    "computedAt": "2026-12-16T09:34:20.517Z",
+    "computedAt": "2026-12-17T01:52:39.579Z",
     "cached": false
   }
 }
